@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://fds421885-debug.github.io/yom-al-tases/sitemap.xml
