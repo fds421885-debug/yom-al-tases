@@ -279,7 +279,7 @@ export function QuizSection() {
                         <button
                           type="button"
                           onClick={handleNext}
-                          className="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-sm font-bold whitespace-nowrap transition-colors cursor-pointer"
+                          className="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary hover:bg-light-primary-container text-light-on-primary font-label text-sm font-bold whitespace-nowrap transition-colors cursor-pointer"
                         >
                           <span>
                             {currentIndex + 1 < totalQuestions

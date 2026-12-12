@@ -20,7 +20,7 @@ export function HeroSection({ introDone }: HeroSectionProps) {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden bg-light-primary text-light-on-primary py-12 sm:py-16 lg:py-20 min-h-[calc(100vh-68px)] flex items-center"
+      className="relative overflow-hidden bg-light-primary text-light-on-primary py-10 sm:py-16 lg:py-20 min-h-[calc(100dvh-68px)] flex items-center"
     >
       {/* 5-Layer Living Heritage Stage Background */}
       <HeritageStageBackground />
@@ -92,7 +92,7 @@ export function HeroSection({ introDone }: HeroSectionProps) {
             whileInView={introDone ? { opacity: 1, y: 0 } : hiddenUp}
             viewport={{ once: false, amount: 'some' }}
             transition={{ duration: 0.6, delay: 0.36, ease }}
-            className="grid grid-cols-3 gap-6 sm:gap-10 pt-5 mt-2 border-t border-golden-sand/30 w-full max-w-lg text-center lg:text-right"
+            className="grid grid-cols-3 gap-3 sm:gap-10 pt-5 mt-2 border-t border-golden-sand/30 w-full max-w-lg text-center lg:text-right"
           >
             <div>
               <dt className="font-label text-xs text-light-on-primary-container">بداية التأسيس</dt>

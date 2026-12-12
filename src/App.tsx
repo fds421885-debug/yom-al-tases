@@ -49,7 +49,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+      <div className="min-h-screen overflow-x-clip flex flex-col bg-light-surface text-light-on-surface">
         <IntroSequence visible={showIntro} onComplete={handleIntroComplete} />
 
         <Navbar />

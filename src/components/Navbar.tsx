@@ -48,23 +48,23 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-golden-sand">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 py-3 flex items-center justify-between gap-4 sm:gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between gap-3 sm:gap-8">
         {/* Zone 1: Brand Emblem & Wordmark */}
         <motion.a
           href="#hero"
           onClick={() => handleNavClick('#hero')}
           whileHover={prefersReducedMotion ? undefined : { scale: 1.02 }}
           whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
-          className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand rounded-md py-1"
+          className="flex items-center gap-2.5 sm:gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand rounded-md py-1"
         >
-          <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#FFF9EE] border border-golden-sand p-0.5 shrink-0 overflow-hidden">
+          <span className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#FFF9EE] border border-golden-sand p-0.5 shrink-0 overflow-hidden">
             <img
               src={`${import.meta.env.BASE_URL}assets/aistudio/1797096082082_84e4017b.png`}
               alt="شعار يوم التأسيس السعودي"
               className="w-full h-full object-contain rounded-full"
             />
           </span>
-          <span className="font-headline text-lg sm:text-xl font-bold text-light-on-primary">
+          <span className="font-headline text-base sm:text-xl font-bold text-light-on-primary">
             يوم التأسيس السعودي
           </span>
         </motion.a>
@@ -140,7 +140,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.22, ease: [0.2, 0, 0, 1] }}
-            className="lg:hidden bg-light-primary-container border-t border-golden-sand/70 px-5 py-4"
+            className="lg:hidden bg-light-primary-container border-t border-golden-sand/70 px-4 py-4 max-h-[calc(100dvh-68px)] overflow-y-auto overscroll-contain"
           >
             <ul className="flex flex-col gap-2">
               {NAV_LINKS.map((link, idx) => {
@@ -169,6 +169,15 @@ export function Navbar() {
                   </motion.li>
                 );
               })}
+              <li className="sm:hidden pt-2 mt-1 border-t border-golden-sand/30">
+                <a
+                  href="#timeline"
+                  onClick={() => handleNavClick('#timeline')}
+                  className="flex items-center justify-center w-full py-3 px-4 rounded-full bg-light-secondary text-light-on-secondary border border-golden-sand font-label text-sm font-bold transition-colors duration-150 hover:bg-golden-sand hover:text-light-primary"
+                >
+                  استكشف المسيرة
+                </a>
+              </li>
             </ul>
           </motion.nav>
         )}
