@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حكاية التأسيس — يوم بدينا (ويب)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'golden-sand': '#C8A45D',
+        'saudi-green': '#0E6B47',
+        'earthy-brown': '#5C3D2E',
+        'light-primary': '#002819',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#06402B',
+        'light-on-primary-container': '#77AC90',
+        'light-secondary': '#775A1A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD589',
+        'light-on-secondary-container': '#775B1B',
+        'light-tertiary': '#4B001D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#730030',
+        'light-on-tertiary-container': '#FF7197',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#9CD2B5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-turquoise': '#00696C',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#6FF6FA',
+        'light-on-turquoise-container': '#002021',
+        'light-lavender': '#6450A5',
+        'light-on-lavender': '#FFFFFF',
+        'light-lavender-container': '#E8DEFF',
+        'light-on-lavender-container': '#20005F',
+        'light-mustard': '#775A00',
+        'light-on-mustard': '#FFFFFF',
+        'light-mustard-container': '#FFDF97',
+        'light-on-mustard-container': '#251A00',
+        'light-terracotta': '#A23E26',
+        'light-on-terracotta': '#FFFFFF',
+        'light-terracotta-container': '#FFDAD2',
+        'light-on-terracotta-container': '#3C0700',
+        'light-lime': '#366B00',
+        'light-on-lime': '#FFFFFF',
+        'light-lime-container': '#B5F480',
+        'light-on-lime-container': '#0C2000',
+        'light-burgundy': '#AA2F56',
+        'light-on-burgundy': '#FFFFFF',
+        'light-burgundy-container': '#FFD9DF',
+        'light-on-burgundy-container': '#3F0017',
+        'dark-primary': '#9CD2B5',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#06402B',
+        'dark-on-primary-container': '#77AC90',
+        'dark-secondary': '#E8C177',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5F4504',
+        'dark-on-secondary-container': '#D9B36B',
+        'dark-tertiary': '#FFB1C1',
+        'dark-on-tertiary': '#66002A',
+        'dark-tertiary-container': '#730030',
+        'dark-on-tertiary-container': '#FF7197',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2C2A22',
+        'dark-surface-container-highest': '#37352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#356850',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-turquoise': '#4CDADD',
+        'dark-on-turquoise': '#003738',
+        'dark-turquoise-container': '#004F51',
+        'dark-on-turquoise-container': '#6FF6FA',
+        'dark-lavender': '#CDBDFF',
+        'dark-on-lavender': '#351F73',
+        'dark-lavender-container': '#4C388B',
+        'dark-on-lavender-container': '#E8DEFF',
+        'dark-mustard': '#EFC148',
+        'dark-on-mustard': '#3E2E00',
+        'dark-mustard-container': '#5A4400',
+        'dark-on-mustard-container': '#FFDF97',
+        'dark-terracotta': '#FFB4A2',
+        'dark-on-terracotta': '#621100',
+        'dark-terracotta-container': '#822710',
+        'dark-on-terracotta-container': '#FFDAD2',
+        'dark-lime': '#9AD867',
+        'dark-on-lime': '#193800',
+        'dark-lime-container': '#275000',
+        'dark-on-lime-container': '#B5F480',
+        'dark-burgundy': '#FFB1C1',
+        'dark-on-burgundy': '#66002A',
+        'dark-burgundy-container': '#8A133F',
+        'dark-on-burgundy-container': '#FFD9DF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'heritage-float': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'heritage-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'heritage-float': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Desktop Navigation -->
+    <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-golden-sand">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../landing-desktop/LandingDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+            <path d="M32 52C32 42 32 28 32 16M32 42C24 40 19 35 17 28M32 42C40 40 45 35 47 28M32 32C25 30 21 25 20 19M32 32C39 30 43 25 44 19M24 52H40" stroke="#C8A45D" stroke-width="2.4" stroke-linecap="round"></path>
+            <circle cx="32" cy="12" r="2.5" fill="#C8A45D"></circle>
+          </svg>
+          <span class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">يوم بدينا</span>
+        </a>
+        <nav aria-label="التنقل الرئيسي" class="flex items-center gap-gutter-lg">
+          <a href="../landing-desktop/LandingDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="../story-desktop/StoryDesktop.html" class="font-label text-label-lg text-golden-sand border-b-2 border-golden-sand py-gutter-xs" data-design-text-token="label-lg">حكاية التأسيس</a>
+          <a href="../regions-desktop/RegionsDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">تراث المملكة</a>
+          <a href="../past-life-desktop/PastLifeDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">عِش الماضي</a>
+          <a href="../quiz-desktop/QuizDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">الاختبار</a>
+          <a href="../studio-desktop/StudioDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">استوديو التصميم</a>
+          <a href="../challenge-desktop/ChallengeDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">تحدي الأصدقاء</a>
+          <a href="../gallery-desktop/GalleryDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">مكتبة التراث</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+      <!-- Page Hero -->
+      <section class="bg-light-primary-container text-light-on-primary py-section-sm border-b-2 border-golden-sand">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm text-golden-sand" data-design-text-token="label-sm">مسيرة ثلاثة قرون</span>
+            <h1 class="font-display text-display-md text-light-on-primary" data-design-text-token="display-md">حكاية التأسيس عبر أربع محطات خالدة</h1>
+            <p class="font-body text-body-lg text-light-surface-dim" data-design-text-token="body-lg">
+              تتبّع مسيرة الدولة السعودية منذ تأسيسها في الدرعية عام 1727م وحتى توحيد المملكة العربية السعودية، وتعرّف على القادة والأحداث المفصلية.
+            </p>
+          </div>
+          <span class="font-mono text-headline-lg text-golden-sand tabular-nums" data-design-text-token="headline-lg">1727م — 1932م</span>
+        </div>
+      </section>
+
+      <!-- Interactive 4-Station Timeline -->
+      <section class="max-w-7xl mx-auto w-full px-gutter-xl py-section-lg flex flex-col gap-gutter-xl">
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-xl">
+          <div role="tablist" aria-label="محطات التأسيس" class="grid grid-cols-4 gap-gutter-md">
+            <button role="tab" id="st-1" aria-selected="true" aria-controls="sp-1" tabindex="0" class="flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-light-primary text-light-on-primary border-2 border-golden-sand text-right transition-colors duration-state-change">
+              <span class="font-mono text-label-sm text-golden-sand tabular-nums" data-design-text-token="label-sm">1139هـ / 1727م</span>
+              <span class="font-headline text-title-lg" data-design-text-token="title-lg">الدولة السعودية الأولى</span>
+            </button>
+            <button role="tab" id="st-2" aria-selected="false" aria-controls="sp-2" tabindex="-1" class="flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-light-surface-container text-light-on-surface border border-light-outline-variant text-right hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1240هـ / 1824م</span>
+              <span class="font-headline text-title-lg" data-design-text-token="title-lg">الدولة السعودية الثانية</span>
+            </button>
+            <button role="tab" id="st-3" aria-selected="false" aria-controls="sp-3" tabindex="-1" class="flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-light-surface-container text-light-on-surface border border-light-outline-variant text-right hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1319هـ / 1902م</span>
+              <span class="font-headline text-title-lg" data-design-text-token="title-lg">الدولة السعودية الثالثة</span>
+            </button>
+            <button role="tab" id="st-4" aria-selected="false" aria-controls="sp-4" tabindex="-1" class="flex flex-col items-start gap-gutter-xs p-gutter-lg rounded-lg bg-light-surface-container text-light-on-surface border border-light-outline-variant text-right hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1351هـ / 1932م</span>
+              <span class="font-headline text-title-lg" data-design-text-token="title-lg">توحيد المملكة</span>
+            </button>
+          </div>
+
+          <!-- Panel 1 -->
+          <div role="tabpanel" id="sp-1" aria-labelledby="st-1" tabindex="0">
+            <article class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="col-span-5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfCv2xjQP-R1HK2_7gsskRtNC0UM5syvpMBF5IrfginAHGkHUlfTCwQEUz7FyUy5BvoGtVD4B9v5O6wDm8JR6G_pdsIcN2xqntGQYVa8mWVXLv4fJs1MX6rDpXSc0UP95vFN6ZD-8p9GzFAwVWcvaeL47PboWoPIFPpIKrM38YfiFTVv1NwF9a6KlgN3gKEnAziSyy8lXCRO7PjyR9SnNe1q7TG2vGqcyZnq64oUDe3cOfzxw1Ro2nUxmvT1Fv" alt="حي الطريف في الدرعية" class="w-full h-80 object-cover rounded-lg">
+              </div>
+              <div class="col-span-7 flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-light-turquoise text-light-on-turquoise font-label text-label-sm" data-design-text-token="label-sm">الإمام محمد بن سعود</span>
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">30 جمادى الآخرة 1139هـ / 22 فبراير 1727م</span>
+                </div>
+                <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">تأسيس الدولة السعودية الأولى في الدرعية</h2>
+                <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                  تولّى الإمام محمد بن سعود الحكم في الدرعية، فأرسى الوحدة والأمن والاستقرار في الجزيرة العربية بعد قرون من الفرقة، وازدهرت العمارة النجدية والعلوم في حي الطريف وقصر سلوى.
+                </p>
+                <details class="p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant">
+                  <summary class="font-label text-label-lg text-light-primary cursor-pointer">تفاصيل إضافية عن هذه المحطة</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    اتخذت الدولة من الدرعية عاصمة لها، وأُدرج حي الطريف التاريخي في قائمة التراث العالمي لليونسكو عام 2010م بوصفه شاهداً على الطراز المعماري النجدي الأصيل.
+                  </p>
+                </details>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 2 -->
+          <div role="tabpanel" id="sp-2" aria-labelledby="st-2" tabindex="0" hidden>
+            <article class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="col-span-5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvW1dt340uUqHMMdhkDJmCf8TVOgnWHtJCAZf6bh2cMuBIz2ezK5noYma5EqgJ2al9GLGZ3zbgHJMHt56wcrCuUxQ-4YF5hmIpGcFQ0p5WVaslfWYs5NIp3aS9DG7BtQjmJiaut_MZI7Z0cbEFOHDpy4z-ElmGTrDCihGxQR5_ICZjw6EiKHwKiyzPq_eEm8Pu4Cm5X_-J2ivrwWFU1vYN3md8jRL-YVldjAkqYQvvLQ7go5xW5qMbJVtouQTig0U83w" alt="الدولة السعودية الثانية في الرياض" class="w-full h-80 object-cover rounded-lg">
+              </div>
+              <div class="col-span-7 flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-light-lavender text-light-on-lavender font-label text-label-sm" data-design-text-token="label-sm">الإمام تركي بن عبدالله</span>
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">1240هـ / 1824م — الرياض</span>
+                </div>
+                <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">قيام الدولة السعودية الثانية</h2>
+                <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                  بعد سبع سنوات من انتهاء الدولة الأولى، أعاد الإمام تركي بن عبدالله تأسيس الدولة السعودية الثانية واتخذ الرياض عاصمة لها، لتعود راية الاستقرار والوحدة.
+                </p>
+                <details class="p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant">
+                  <summary class="font-label text-label-lg text-light-primary cursor-pointer">تفاصيل إضافية عن هذه المحطة</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    شهدت الدولة الثانية استمرار النهج الإداري والعمراني الأصيل وبناء جامع الإمام تركي بن عبدالله وقصر الحكم في قلب الرياض.
+                  </p>
+                </details>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 3 -->
+          <div role="tabpanel" id="sp-3" aria-labelledby="st-3" tabindex="0" hidden>
+            <article class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="col-span-5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoWvj4lyAA-v0KZmHpWmkeyJCQrgWp47L0mOtQlc3rEVrinUE-RWoGsHRKFv5paFbm_9B-CVN-pqA1nomTGOvHLFEfS-hGqvJdsulQKgM9YY6QbJTPSgTLaYfWF7ZuszFGxszKcPezyaKSRdmR0J0L7-lPZbf92ainjRtfT_b9Ii4Eet-hMBGFmHS_HebXbbLFB9Ifx3so8ne0rsp3TqSPCAKU9O1Gcyl3StyL5OqSHG5hYcqwr3Kp" alt="استرداد الرياض 1902م" class="w-full h-80 object-cover rounded-lg">
+              </div>
+              <div class="col-span-7 flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-light-terracotta text-light-on-terracotta font-label text-label-sm" data-design-text-token="label-sm">الملك عبدالعزيز بن عبدالرحمن</span>
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">5 شوال 1319هـ / 1902م</span>
+                </div>
+                <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">تأسيس الدولة السعودية الثالثة واسترداد الرياض</h2>
+                <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                  انطلق الملك عبدالعزيز بن عبدالرحمن آل سعود في رحلة بطولية لاسترداد الرياض، ليبدأ مرحلة تاريخية جديدة نحو توحيد البلاد وبناء الدولة الحديثة.
+                </p>
+                <details class="p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant">
+                  <summary class="font-label text-label-lg text-light-primary cursor-pointer">تفاصيل إضافية عن هذه المحطة</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    شكّل استرداد الرياض نقطة التحول الكبرى التي توالت بعدها مراحل توحيد المناطق تحت قيادة واحدة يسودها الأمن والنظام.
+                  </p>
+                </details>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel 4 -->
+          <div role="tabpanel" id="sp-4" aria-labelledby="st-4" tabindex="0" hidden>
+            <article class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+              <div class="col-span-5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAq214quAHbVj8p5hja-jZxjNbDSrHjcHABH6VYUmPsDOo_hFBLrj95siYt2Mgofoyt2nDcN42tdPrMcvFobqnwRuL4Wp6Yn5I2N45DjBWSbDDvei65maBj6xjQSKkjz_LHp1-sSO4fjBg51pM-kigSOBog7ev09CcbY_9LwRoAAD9dz-3gyM3a_R1dGuI9B7CVlc6rCCPxCgDFEuuhGW6_Inuah-pbT5bDvl6-Ui7dwG4uYaXwB5fP0Odt1w" alt="توحيد المملكة العربية السعودية" class="w-full h-80 object-cover rounded-lg">
+              </div>
+              <div class="col-span-7 flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="px-gutter-md py-gutter-xs rounded-full bg-light-burgundy text-light-on-burgundy font-label text-label-sm" data-design-text-token="label-sm">المملكة العربية السعودية</span>
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">21 جمادى الأولى 1351هـ / 23 سبتمبر 1932م</span>
+                </div>
+                <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">إعلان توحيد المملكة العربية السعودية</h2>
+                <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                  توجت مسيرة التأسيس والتوحيد بإعلان قيام المملكة العربية السعودية، لتنطلق مسيرة النهضة والتنمية المستمرة حتى يومنا الحاضر.
+                </p>
+                <details class="p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant">
+                  <summary class="font-label text-label-lg text-light-primary cursor-pointer">تفاصيل إضافية عن هذه المحطة</summary>
+                  <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-sm" data-design-text-token="body-md">
+                    صدر الأمر الملكي الكريم باعتماد يوم 22 فبراير يوماً للتأسيس احتفاءً بالعمق التاريخي الممتد لثلاثة قرون منذ عام 1727م.
+                  </p>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-golden-sand py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-lg">
+        <span class="font-headline text-title-lg text-golden-sand" data-design-text-token="title-lg">يوم التأسيس السعودي — 1727م</span>
+        <a href="../references-desktop/ReferencesDesktop.html" class="font-label text-label-sm text-light-surface-dim hover:text-golden-sand underline" data-design-text-token="label-sm">المصادر والمراجع</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('[role="tab"]');
+      const panels = document.querySelectorAll('[role="tabpanel"]');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-2', 'border-golden-sand');
+            t.classList.add('bg-light-surface-container', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          });
+          panels.forEach(function (p) { p.hidden = true; });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary', 'border-2', 'border-golden-sand');
+          tab.classList.remove('bg-light-surface-container', 'text-light-on-surface', 'border', 'border-light-outline-variant');
+          const p = document.getElementById(tab.getAttribute('aria-controls'));
+          if (p) p.hidden = false;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

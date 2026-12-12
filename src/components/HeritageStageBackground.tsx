@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
-import { HERO_STAGE_IMAGE } from '../data/heritageData';
+import { getHeroStageImage } from '../data/heritageData';
 import { useMotionConfig } from '../hooks/useMotionConfig';
 import { NajdiShurfatBorder, SaduWeaveBand } from './NajdiPatterns';
 
@@ -27,9 +27,8 @@ export function HeritageStageBackground() {
 
         {!imgFailed && (
           <img
-            src={HERO_STAGE_IMAGE}
+            src={getHeroStageImage()}
             alt=""
-            referrerPolicy="no-referrer"
             onError={() => setImgFailed(true)}
             className="absolute inset-0 w-full h-full object-cover opacity-28 mix-blend-luminosity"
           />

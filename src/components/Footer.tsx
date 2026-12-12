@@ -3,6 +3,7 @@ import { RotateCcw } from 'lucide-react';
 import { TreeOfLifeSvg } from './TreeOfLifeSvg';
 import { NajdiShurfatBorder } from './NajdiPatterns';
 import { useMotionConfig } from '../hooks/useMotionConfig';
+import { AppLink } from '../router';
 
 interface FooterProps {
   onReplayIntro: () => void;
@@ -37,12 +38,12 @@ export function Footer({ onReplayIntro }: FooterProps) {
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
-          <a
-            href="#references"
+          <AppLink
+            to="/sources"
             className="text-xs sm:text-sm font-label font-bold text-light-surface-dim hover:text-golden-sand underline underline-offset-4 transition-colors whitespace-nowrap"
           >
-            المصادر والمراجع التاريخية
-          </a>
+            المصادر والمراجع
+          </AppLink>
 
           <motion.button
             type="button"

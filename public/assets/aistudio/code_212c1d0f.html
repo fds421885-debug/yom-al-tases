@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اكتشف تراث المملكة — يوم بدينا (ويب)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'golden-sand': '#C8A45D',
+        'saudi-green': '#0E6B47',
+        'earthy-brown': '#5C3D2E',
+        'light-primary': '#002819',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#06402B',
+        'light-on-primary-container': '#77AC90',
+        'light-secondary': '#775A1A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD589',
+        'light-on-secondary-container': '#775B1B',
+        'light-tertiary': '#4B001D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#730030',
+        'light-on-tertiary-container': '#FF7197',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#9CD2B5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-turquoise': '#00696C',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#6FF6FA',
+        'light-on-turquoise-container': '#002021',
+        'light-lavender': '#6450A5',
+        'light-on-lavender': '#FFFFFF',
+        'light-lavender-container': '#E8DEFF',
+        'light-on-lavender-container': '#20005F',
+        'light-mustard': '#775A00',
+        'light-on-mustard': '#FFFFFF',
+        'light-mustard-container': '#FFDF97',
+        'light-on-mustard-container': '#251A00',
+        'light-terracotta': '#A23E26',
+        'light-on-terracotta': '#FFFFFF',
+        'light-terracotta-container': '#FFDAD2',
+        'light-on-terracotta-container': '#3C0700',
+        'light-lime': '#366B00',
+        'light-on-lime': '#FFFFFF',
+        'light-lime-container': '#B5F480',
+        'light-on-lime-container': '#0C2000',
+        'light-burgundy': '#AA2F56',
+        'light-on-burgundy': '#FFFFFF',
+        'light-burgundy-container': '#FFD9DF',
+        'light-on-burgundy-container': '#3F0017',
+        'dark-primary': '#9CD2B5',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#06402B',
+        'dark-on-primary-container': '#77AC90',
+        'dark-secondary': '#E8C177',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5F4504',
+        'dark-on-secondary-container': '#D9B36B',
+        'dark-tertiary': '#FFB1C1',
+        'dark-on-tertiary': '#66002A',
+        'dark-tertiary-container': '#730030',
+        'dark-on-tertiary-container': '#FF7197',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2C2A22',
+        'dark-surface-container-highest': '#37352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#356850',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-turquoise': '#4CDADD',
+        'dark-on-turquoise': '#003738',
+        'dark-turquoise-container': '#004F51',
+        'dark-on-turquoise-container': '#6FF6FA',
+        'dark-lavender': '#CDBDFF',
+        'dark-on-lavender': '#351F73',
+        'dark-lavender-container': '#4C388B',
+        'dark-on-lavender-container': '#E8DEFF',
+        'dark-mustard': '#EFC148',
+        'dark-on-mustard': '#3E2E00',
+        'dark-mustard-container': '#5A4400',
+        'dark-on-mustard-container': '#FFDF97',
+        'dark-terracotta': '#FFB4A2',
+        'dark-on-terracotta': '#621100',
+        'dark-terracotta-container': '#822710',
+        'dark-on-terracotta-container': '#FFDAD2',
+        'dark-lime': '#9AD867',
+        'dark-on-lime': '#193800',
+        'dark-lime-container': '#275000',
+        'dark-on-lime-container': '#B5F480',
+        'dark-burgundy': '#FFB1C1',
+        'dark-on-burgundy': '#66002A',
+        'dark-burgundy-container': '#8A133F',
+        'dark-on-burgundy-container': '#FFD9DF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'heritage-float': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'heritage-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'heritage-float': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-golden-sand">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../landing-desktop/LandingDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+            <path d="M32 52C32 42 32 28 32 16M32 42C24 40 19 35 17 28M32 42C40 40 45 35 47 28M24 52H40" stroke="#C8A45D" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">يوم بدينا</span>
+        </a>
+        <nav aria-label="التنقل الرئيسي" class="flex items-center gap-gutter-lg">
+          <a href="../landing-desktop/LandingDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="../story-desktop/StoryDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">حكاية التأسيس</a>
+          <a href="../regions-desktop/RegionsDesktop.html" class="font-label text-label-lg text-golden-sand border-b-2 border-golden-sand py-gutter-xs" data-design-text-token="label-lg">تراث المملكة</a>
+          <a href="../past-life-desktop/PastLifeDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">عِش الماضي</a>
+          <a href="../quiz-desktop/QuizDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">الاختبار</a>
+          <a href="../studio-desktop/StudioDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">استوديو التصميم</a>
+          <a href="../challenge-desktop/ChallengeDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">تحدي الأصدقاء</a>
+          <a href="../gallery-desktop/GalleryDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">مكتبة التراث</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+      <section class="bg-light-turquoise text-light-on-turquoise py-section-sm border-b-2 border-golden-sand">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm opacity-90" data-design-text-token="label-sm">خريطة التنوع الثقافي</span>
+            <h1 class="font-display text-display-md" data-design-text-token="display-md">اكتشف تراث مناطق المملكة</h1>
+          </div>
+          <p class="font-body text-body-md max-w-md opacity-95" data-design-text-token="body-md">
+            اختر أي منطقة على الخريطة التفاعلية لاستعراض أزيائها التقليدية، مأكولاتها، حرفها، وعمارتها الأصيلة.
+          </p>
+        </div>
+      </section>
+
+      <section class="max-w-7xl mx-auto w-full px-gutter-xl py-section-lg grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Interactive Map Panel (5 cols) -->
+        <div class="col-span-5 p-gutter-lg rounded-xl bg-light-primary-container text-light-on-primary border-2 border-golden-sand flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm text-golden-sand" data-design-text-token="headline-sm">اختر المنطقة</h2>
+          <svg viewBox="0 0 400 340" class="w-full h-auto" role="img" aria-label="خريطة تفاعلية لمناطق المملكة العربية السعودية">
+            <!-- Stylized Map Silhouette -->
+            <path d="M90,50 L210,35 L300,85 L345,165 L320,255 L220,295 L135,310 L95,245 L55,155 Z" fill="#002819" stroke="#C8A45D" stroke-width="2.5"></path>
+            <!-- Region Hotspots -->
+            <g class="region-pin cursor-pointer" data-region="north">
+              <circle cx="155" cy="80" r="18" fill="#6450A5" stroke="#FFF9EE" stroke-width="2"></circle>
+              <text x="155" y="85" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Tajawal">الشمال</text>
+            </g>
+            <g class="region-pin cursor-pointer" data-region="central">
+              <circle cx="205" cy="160" r="22" fill="#C8A45D" stroke="#FFF9EE" stroke-width="2.5"></circle>
+              <text x="205" y="165" text-anchor="middle" fill="#002819" font-size="12" font-weight="bold" font-family="Tajawal">الوسطى</text>
+            </g>
+            <g class="region-pin cursor-pointer" data-region="east">
+              <circle cx="295" cy="155" r="19" fill="#00696C" stroke="#FFF9EE" stroke-width="2"></circle>
+              <text x="295" y="160" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Tajawal">الشرقية</text>
+            </g>
+            <g class="region-pin cursor-pointer" data-region="west">
+              <circle cx="110" cy="175" r="19" fill="#A23E26" stroke="#FFF9EE" stroke-width="2"></circle>
+              <text x="110" y="180" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Tajawal">الغربية</text>
+            </g>
+            <g class="region-pin cursor-pointer" data-region="south">
+              <circle cx="155" cy="260" r="19" fill="#366B00" stroke="#FFF9EE" stroke-width="2"></circle>
+              <text x="155" y="265" text-anchor="middle" fill="#FFFFFF" font-size="11" font-family="Tajawal">الجنوبية</text>
+            </g>
+          </svg>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <button type="button" data-region="central" class="region-btn px-gutter-md py-gutter-xs rounded-full bg-golden-sand text-light-primary font-label text-label-sm">الوسطى (نجد)</button>
+            <button type="button" data-region="west" class="region-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-golden-sand/50 font-label text-label-sm">الغربية (الحجاز)</button>
+            <button type="button" data-region="east" class="region-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-golden-sand/50 font-label text-label-sm">الشرقية</button>
+            <button type="button" data-region="south" class="region-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-golden-sand/50 font-label text-label-sm">الجنوبية (عسير)</button>
+            <button type="button" data-region="north" class="region-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-golden-sand/50 font-label text-label-sm">الشمالية</button>
+          </div>
+        </div>
+
+        <!-- Region Details (7 cols) -->
+        <div class="col-span-7 flex flex-col gap-gutter-lg">
+          <div class="p-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex items-center gap-gutter-lg">
+            <img id="reg-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCfCv2xjQP-R1HK2_7gsskRtNC0UM5syvpMBF5IrfginAHGkHUlfTCwQEUz7FyUy5BvoGtVD4B9v5O6wDm8JR6G_pdsIcN2xqntGQYVa8mWVXLv4fJs1MX6rDpXSc0UP95vFN6ZD-8p9GzFAwVWcvaeL47PboWoPIFPpIKrM38YfiFTVv1NwF9a6KlgN3gKEnAziSyy8lXCRO7PjyR9SnNe1q7TG2vGqcyZnq64oUDe3cOfzxw1Ro2nUxmvT1Fv" alt="تراث المنطقة" class="w-44 h-36 object-cover rounded-lg shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <span id="reg-tag" class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">قلب الجزيرة العربية</span>
+              <h2 id="reg-title" class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">المنطقة الوسطى (نجد)</h2>
+              <p id="reg-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                مهد التأسيس وعاصمة الدولة السعودية، تتميز بعمارتها الطينية في الدرعية وفنون العرضة السعودية.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm text-light-primary"><span class="material-symbols-outlined">checkroom</span><h3 class="font-headline text-title-lg">الأزياء التقليدية</h3></div>
+              <p id="reg-attire" class="font-body text-body-md text-light-on-surface-variant">الدقلة، المرودن، البشت النجدي، وثوب المقطع النسائي المطرز.</p>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm text-light-primary"><span class="material-symbols-outlined">restaurant</span><h3 class="font-headline text-title-lg">الأكلات الشعبية</h3></div>
+              <p id="reg-food" class="font-body text-body-md text-light-on-surface-variant">الجريش، المرقوق، القرصان، والحنيني بالتمر والسمن.</p>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm text-light-primary"><span class="material-symbols-outlined">handyman</span><h3 class="font-headline text-title-lg">الحرف اليدوية</h3></div>
+              <p id="reg-craft" class="font-body text-body-md text-light-on-surface-variant">نقش الأبواب الخشبية، حياكة السدو، وصناعة الخوصيات.</p>
+            </article>
+            <article class="p-gutter-lg rounded-lg bg-light-surface-container border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm text-light-primary"><span class="material-symbols-outlined">castle</span><h3 class="font-headline text-title-lg">العمارة والفنون</h3></div>
+              <p id="reg-arch" class="font-body text-body-md text-light-on-surface-variant">العمارة الطينية بالفرجات المثلثية، وفن العرضة والسامري.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-golden-sand py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between">
+        <span class="font-headline text-title-lg text-golden-sand">يوم التأسيس السعودي — 1727م</span>
+        <a href="../references-desktop/ReferencesDesktop.html" class="font-label text-label-sm text-light-surface-dim hover:text-golden-sand underline">المصادر والمراجع</a>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="1bd96e7cba9bfbde===../../images/heritage_diriyah_stage.jpg|||c79ebbbd0d72842d===../../images/region_hejaz_albalad.jpg|||7c151e348c4dd68c===../../images/heritage_sadu_hospitality.jpg|||ace43990619a0f94===../../images/region_asir_alqatt.jpg|||0953b2ad950aaa85===../../images/past_life_scene.jpg">
+    (function () {
+      const data = {
+        central: { tag: 'قلب الجزيرة العربية', title: 'المنطقة الوسطى (نجد)', desc: 'مهد التأسيس وعاصمة الدولة السعودية، تتميز بعمارتها الطينية وفنون العرضة.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCfCv2xjQP-R1HK2_7gsskRtNC0UM5syvpMBF5IrfginAHGkHUlfTCwQEUz7FyUy5BvoGtVD4B9v5O6wDm8JR6G_pdsIcN2xqntGQYVa8mWVXLv4fJs1MX6rDpXSc0UP95vFN6ZD-8p9GzFAwVWcvaeL47PboWoPIFPpIKrM38YfiFTVv1NwF9a6KlgN3gKEnAziSyy8lXCRO7PjyR9SnNe1q7TG2vGqcyZnq64oUDe3cOfzxw1Ro2nUxmvT1Fv', attire: 'الدقلة، المرودن، البشت النجدي، وثوب المقطع النسائي.', food: 'الجريش، المرقوق، القرصان، والحنيني.', craft: 'نقش الأبواب الخشبية، السدو، وصناعة الخوصيات.', arch: 'العمارة الطينية بالدرعية، والعرضة السعودية.' },
+        west: { tag: 'بوابة الحرمين', title: 'المنطقة الغربية (الحجاز)', desc: 'تراث بحري وعمراني عريق يتجلى في جدة التاريخية والرواشين الخشبية.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCeKy_i6NtXrhNPuXSYxZk6WdNhkFaCMiPoIM5Q3EpQLAKAQrutpbkDc1T3xKgtwqgCp2TlUfJhyf1viYIOz7fvTMeKe5M8uPD3Eomw6RdaiC83VwNrCbkTaXGN0uocIiGZUT-sNu0bV2GIviQkeTjyAXrI0Ruc_MvKgKnkx5iE7LYXRci7za8mYpUaYNfAmKEY17qco1GG-rwNxkPTELYhvfl_EbjtDRl4nRYOg8UEm6nTzKcNIloK5TsW5g', attire: 'العمامة الحجازية، الصديرية، وثوب المسدح.', food: 'السليق الطائفي، المطبّق، والدبيازة.', craft: 'نجارة الرواشين، وصناعة المسابح والفضيات.', arch: 'بيوت الحجر المنقبي والرواشين، وفن المزمار والمجس.' },
+        east: { tag: 'واحة الأحساء والخليج', title: 'المنطقة الشرقية', desc: 'تاريخ بحري وتجاري عريق يجمع بين النخيل والغوص على اللؤلؤ.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDvW1dt340uUqHMMdhkDJmCf8TVOgnWHtJCAZf6bh2cMuBIz2ezK5noYma5EqgJ2al9GLGZ3zbgHJMHt56wcrCuUxQ-4YF5hmIpGcFQ0p5WVaslfWYs5NIp3aS9DG7BtQjmJiaut_MZI7Z0cbEFOHDpy4z-ElmGTrDCihGxQR5_ICZjw6EiKHwKiyzPq_eEm8Pu4Cm5X_-J2ivrwWFU1vYN3md8jRL-YVldjAkqYQvvLQ7go5xW5qMbJVtouQTig0U83w', attire: 'البشت الحساوي، الغترة، وثوب النشل المذهب.', food: 'المجبوس، الهريس، وأرز الحساوي.', craft: 'الخياطة الحساوية (البشت)، والفخار والخوص.', arch: 'أقواس الجص المزخرفة، وفن الفجري البحري.' },
+        south: { tag: 'قمم السراة والجمال', title: 'المنطقة الجنوبية (عسير)', desc: 'تشتهر بفن القط العسيري المدرج في اليونسكو والقصور الحجرية.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCmcwqZcgzEsJWTqBLjZrX3dHzh3fYTmfjbDvg220UPTwAvhP9fuAUEMspuiF0bPZagXto4MJ1IeaexRyWzabw6OZ5thpU9YUTVNdAKsFoPWQ9ochMAT3fKTtPFzkHE6sEIFf4viFm_Fl0Jd7dyiK_2Riou6e0xZQEqOg5wXTiSVkeDIH2pVVDzSPuvTAOX9lgiMjwTad6puhyeIx96ZhufC8lmhx7q8tA-0j5wZC4s8IY2Fyf_cP3OdTCm', attire: 'الثوب العسيري المطرز، العصابة، والجنبية.', food: 'العريكة، الحنيذ، والمشغوثة.', craft: 'فن القط العسيري، وصناعة العسل والفخار.', arch: 'الحصون الحجرية والرقاع، وفن الخطوة الجنوبية.' },
+        north: { tag: 'الأصالة والكرم', title: 'المنطقة الشمالية', desc: 'موطن السدو الأصيل والمجالس المفتوحة وتراث البادية العريق.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCoWvj4lyAA-v0KZmHpWmkeyJCQrgWp47L0mOtQlc3rEVrinUE-RWoGsHRKFv5paFbm_9B-CVN-pqA1nomTGOvHLFEfS-hGqvJdsulQKgM9YY6QbJTPSgTLaYfWF7ZuszFGxszKcPezyaKSRdmR0J0L7-lPZbf92ainjRtfT_b9Ii4Eet-hMBGFmHS_HebXbbLFB9Ifx3so8ne0rsp3TqSPCAKU9O1Gcyl3StyL5OqSHG5hYcqwr3Kp', attire: 'الفروة، الشماغ، والمجول النسائي.', food: 'المنسف، المليحية، والفتّة.', craft: 'نسيج السدو الصوفي وصناعة بيوت الشعر.', arch: 'القلاع التاريخية، وفن الدحة الشمالية.' }
+      };
+      function selectRegion(k) {
+        const d = data[k]; if (!d) return;
+        document.getElementById('reg-tag').textContent = d.tag;
+        document.getElementById('reg-title').textContent = d.title;
+        document.getElementById('reg-desc').textContent = d.desc;
+        document.getElementById('reg-img').src = d.img;
+        document.getElementById('reg-attire').textContent = d.attire;
+        document.getElementById('reg-food').textContent = d.food;
+        document.getElementById('reg-craft').textContent = d.craft;
+        document.getElementById('reg-arch').textContent = d.arch;
+        document.querySelectorAll('.region-btn').forEach(b => {
+          const active = b.dataset.region === k;
+          b.className = active
+            ? 'region-btn px-gutter-md py-gutter-xs rounded-full bg-golden-sand text-light-primary font-label text-label-sm'
+            : 'region-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary border border-golden-sand/50 font-label text-label-sm';
+        });
+      }
+      document.querySelectorAll('.region-pin, .region-btn').forEach(el => el.addEventListener('click', () => selectRegion(el.dataset.region)));
+    })();
+  </script>
+
+
+</body></html>

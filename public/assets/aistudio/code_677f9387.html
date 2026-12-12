@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الاختبار الثقافي — يوم بدينا (جوال)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'golden-sand': '#C8A45D',
+        'saudi-green': '#0E6B47',
+        'earthy-brown': '#5C3D2E',
+        'light-primary': '#002819',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#06402B',
+        'light-on-primary-container': '#77AC90',
+        'light-secondary': '#775A1A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD589',
+        'light-on-secondary-container': '#775B1B',
+        'light-tertiary': '#4B001D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#730030',
+        'light-on-tertiary-container': '#FF7197',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#9CD2B5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-turquoise': '#00696C',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#6FF6FA',
+        'light-on-turquoise-container': '#002021',
+        'light-lavender': '#6450A5',
+        'light-on-lavender': '#FFFFFF',
+        'light-lavender-container': '#E8DEFF',
+        'light-on-lavender-container': '#20005F',
+        'light-mustard': '#775A00',
+        'light-on-mustard': '#FFFFFF',
+        'light-mustard-container': '#FFDF97',
+        'light-on-mustard-container': '#251A00',
+        'light-terracotta': '#A23E26',
+        'light-on-terracotta': '#FFFFFF',
+        'light-terracotta-container': '#FFDAD2',
+        'light-on-terracotta-container': '#3C0700',
+        'light-lime': '#366B00',
+        'light-on-lime': '#FFFFFF',
+        'light-lime-container': '#B5F480',
+        'light-on-lime-container': '#0C2000',
+        'light-burgundy': '#AA2F56',
+        'light-on-burgundy': '#FFFFFF',
+        'light-burgundy-container': '#FFD9DF',
+        'light-on-burgundy-container': '#3F0017',
+        'dark-primary': '#9CD2B5',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#06402B',
+        'dark-on-primary-container': '#77AC90',
+        'dark-secondary': '#E8C177',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5F4504',
+        'dark-on-secondary-container': '#D9B36B',
+        'dark-tertiary': '#FFB1C1',
+        'dark-on-tertiary': '#66002A',
+        'dark-tertiary-container': '#730030',
+        'dark-on-tertiary-container': '#FF7197',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2C2A22',
+        'dark-surface-container-highest': '#37352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#356850',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-turquoise': '#4CDADD',
+        'dark-on-turquoise': '#003738',
+        'dark-turquoise-container': '#004F51',
+        'dark-on-turquoise-container': '#6FF6FA',
+        'dark-lavender': '#CDBDFF',
+        'dark-on-lavender': '#351F73',
+        'dark-lavender-container': '#4C388B',
+        'dark-on-lavender-container': '#E8DEFF',
+        'dark-mustard': '#EFC148',
+        'dark-on-mustard': '#3E2E00',
+        'dark-mustard-container': '#5A4400',
+        'dark-on-mustard-container': '#FFDF97',
+        'dark-terracotta': '#FFB4A2',
+        'dark-on-terracotta': '#621100',
+        'dark-terracotta-container': '#822710',
+        'dark-on-terracotta-container': '#FFDAD2',
+        'dark-lime': '#9AD867',
+        'dark-on-lime': '#193800',
+        'dark-lime-container': '#275000',
+        'dark-on-lime-container': '#B5F480',
+        'dark-burgundy': '#FFB1C1',
+        'dark-on-burgundy': '#66002A',
+        'dark-burgundy-container': '#8A133F',
+        'dark-on-burgundy-container': '#FFD9DF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'heritage-float': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'heritage-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'heritage-float': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-golden-sand">
+      <div class="px-page-margin py-gutter-md flex items-center justify-between">
+        <a href="../landing-mobile/LandingMobile.html" class="flex items-center gap-gutter-sm">
+          <svg width="30" height="30" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+            <path d="M32 52C32 42 32 28 32 16M32 42C24 40 19 35 17 28M32 42C40 40 45 35 47 28M24 52H40" stroke="#C8A45D" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-primary">الاختبار الثقافي</span>
+        </a>
+        <button id="m-menu-btn" type="button" aria-label="القائمة" class="w-10 h-10 rounded-full bg-light-primary-container border border-golden-sand inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="m-drawer" hidden class="bg-light-primary-container border-t border-golden-sand px-page-margin py-gutter-md grid grid-cols-2 gap-gutter-sm">
+        <a href="../landing-mobile/LandingMobile.html" class="py-gutter-xs text-light-on-primary font-label text-label-sm">الرئيسية</a>
+        <a href="../story-mobile/StoryMobile.html" class="py-gutter-xs text-light-on-primary font-label text-label-sm">حكاية التأسيس</a>
+        <a href="../regions-mobile/RegionsMobile.html" class="py-gutter-xs text-light-on-primary font-label text-label-sm">تراث المملكة</a>
+        <a href="../past-life-mobile/PastLifeMobile.html" class="py-gutter-xs text-light-on-primary font-label text-label-sm">عِش الماضي</a>
+        <a href="../quiz-mobile/QuizMobile.html" class="py-gutter-xs text-golden-sand font-label text-label-sm">الاختبار</a>
+        <a href="../studio-mobile/StudioMobile.html" class="py-gutter-xs text-light-on-primary font-label text-label-sm">استوديو التصميم</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+      <section class="bg-light-lavender text-light-on-lavender px-page-margin py-gutter-xl border-b-2 border-golden-sand">
+        <h1 class="font-display text-display-md-mobile" data-design-text-token="display-md-mobile">الاختبار الثقافي</h1>
+        <p class="font-body text-body-md opacity-95 mt-gutter-xs">اختبر معلوماتك واحصل على شهادة إنجاز.</p>
+      </section>
+
+      <section class="px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+        <div id="mq-box" class="p-gutter-lg rounded-xl bg-light-surface-container-lowest border-2 border-golden-sand flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">التاريخ والتراث</span>
+            <span id="mq-step" class="font-mono text-label-sm text-light-secondary tabular-nums">1 / 3</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+            <div id="mq-prog" class="h-full bg-light-primary" style="width: 33%;"></div>
+          </div>
+          <h2 id="mq-q" class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">
+            في أي عام تأسست الدولة السعودية الأولى؟
+          </h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <button type="button" data-idx="0" class="mq-opt p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant text-right font-body text-body-md">1139هـ / 1727م</button>
+            <button type="button" data-idx="1" class="mq-opt p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant text-right font-body text-body-md">1240هـ / 1824م</button>
+            <button type="button" data-idx="2" class="mq-opt p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant text-right font-body text-body-md">1351هـ / 1932م</button>
+          </div>
+          <div id="mq-fb" hidden class="p-gutter-md rounded-lg bg-light-surface-container flex flex-col gap-gutter-sm">
+            <p id="mq-fb-txt" class="font-body text-body-md"></p>
+            <button id="mq-next" type="button" class="w-full py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">التالي</button>
+          </div>
+        </div>
+
+        <div id="mq-res" hidden class="p-gutter-lg rounded-xl bg-light-primary-container text-light-on-primary border-2 border-golden-sand text-center flex flex-col items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-display-md-mobile text-golden-sand">workspace_premium</span>
+          <h2 class="font-headline text-headline-lg text-golden-sand">شهادة إنجاز</h2>
+          <p id="mq-score" class="font-headline text-headline-md"></p>
+          <button id="mq-restart" type="button" class="w-full py-gutter-md rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">إعادة الاختبار</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-golden-sand px-page-margin py-gutter-lg flex items-center justify-between">
+      <span class="font-label text-label-sm text-golden-sand">يوم التأسيس — 1727م</span>
+      <a href="../references-mobile/ReferencesMobile.html" class="font-label text-label-sm text-light-on-primary underline">المصادر والمراجع</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('m-menu-btn');
+      const drw = document.getElementById('m-drawer');
+      if (btn && drw) btn.addEventListener('click', () => { drw.hidden = !drw.hidden; });
+      const qs = [
+        { q: 'في أي عام تأسست الدولة السعودية الأولى؟', opts: ['1139هـ / 1727م', '1240هـ / 1824م', '1351هـ / 1932م'], ans: 0, exp: 'انطلقت من الدرعية عام 1139هـ / 1727م.' },
+        { q: 'ما الحي التاريخي بالدرعية المدرج في اليونسكو؟', opts: ['حي المربع', 'حي الطريف', 'حي البلد'], ans: 1, exp: 'حي الطريف عاصمة الدولة السعودية الأولى.' },
+        { q: 'ما الاسم التقليدي للرداء الرجالي ذي الأكمام الواسعة؟', opts: ['المرودن', 'البشت', 'الصديرية'], ans: 0, exp: 'المرودن من أبرز الأزياء النجدية الأصيلة.' }
+      ];
+      let c = 0, s = 0;
+      function draw() {
+        const it = qs[c];
+        document.getElementById('mq-step').textContent = (c + 1) + ' / ' + qs.length;
+        document.getElementById('mq-prog').style.width = ((c + 1) / qs.length * 100) + '%';
+        document.getElementById('mq-q').textContent = it.q;
+        document.getElementById('mq-fb').hidden = true;
+        document.querySelectorAll('.mq-opt').forEach((b, i) => {
+          b.textContent = it.opts[i]; b.disabled = false;
+          b.className = 'mq-opt p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant text-right font-body text-body-md';
+        });
+      }
+      document.querySelectorAll('.mq-opt').forEach(b => b.addEventListener('click', () => {
+        const ok = Number(b.dataset.idx) === qs[c].ans;
+        if (ok) s++;
+        document.querySelectorAll('.mq-opt').forEach(x => x.disabled = true);
+        b.className = ok ? 'mq-opt p-gutter-md rounded-lg bg-light-lime text-light-on-lime text-right font-body text-body-md' : 'mq-opt p-gutter-md rounded-lg bg-light-error-container text-light-on-error-container text-right font-body text-body-md';
+        document.getElementById('mq-fb-txt').textContent = (ok ? 'أحسنت! ' : 'حاول مجدداً. ') + qs[c].exp;
+        document.getElementById('mq-fb').hidden = false;
+      }));
+      document.getElementById('mq-next').addEventListener('click', () => {
+        c++;
+        if (c < qs.length) draw();
+        else { document.getElementById('mq-box').hidden = true; document.getElementById('mq-score').textContent = 'نتيجتك: ' + s + ' من ' + qs.length; document.getElementById('mq-res').hidden = false; }
+      });
+      document.getElementById('mq-restart').addEventListener('click', () => { c = 0; s = 0; document.getElementById('mq-res').hidden = true; document.getElementById('mq-box').hidden = false; draw(); });
+    })();
+  </script>
+
+
+</body></html>

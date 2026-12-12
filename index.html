@@ -4,8 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>يوم التأسيس السعودي — 1139هـ / 1727م | يوم بدينا</title>
-    <link rel="icon" type="image/png" href="./assets/aistudio/1797096082082_84e4017b.png" />
-    <link rel="apple-touch-icon" href="./assets/aistudio/1797096082082_84e4017b.png" />
+    <link rel="icon" type="image/png" href="%BASE_URL%assets/aistudio/1797096082082_84e4017b.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%assets/aistudio/1797096082082_84e4017b.png" />
+    <script>
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
     <meta
       name="description"
       content="تجربة تفاعلية ليوم التأسيس السعودي تستعرض تاريخ الدولة السعودية الأولى والثانية والثالثة، الركائز الثقافية الست، الخط الزمني الموثق، والاختبار التراثي."

@@ -1,8 +1,9 @@
 import { motion, useScroll, useTransform } from 'motion/react';
-import { ArrowDownLeft, Compass } from 'lucide-react';
+import { ArrowLeft, Compass } from 'lucide-react';
 import { HeritageStageBackground } from './HeritageStageBackground';
 import { TreeOfLifeSvg } from './TreeOfLifeSvg';
 import { useMotionConfig } from '../hooks/useMotionConfig';
+import { AppLink } from '../router';
 
 interface HeroSectionProps {
   introDone: boolean;
@@ -65,15 +66,13 @@ export function HeroSection({ introDone }: HeroSectionProps) {
             transition={{ duration: 0.6, delay: 0.28, ease }}
             className="flex flex-col sm:flex-row w-full sm:w-auto items-stretch sm:items-center gap-3 sm:gap-4 pt-2"
           >
-            <motion.a
-              href="#timeline"
-              whileHover={prefersReducedMotion ? undefined : { y: -2 }}
-              whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
-              className="group inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-light-secondary text-light-on-secondary border border-golden-sand font-label text-sm sm:text-base font-bold whitespace-nowrap transition-colors duration-150 hover:bg-golden-sand hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand"
+            <AppLink
+              to="/history"
+              className="group inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-light-secondary text-light-on-secondary border border-golden-sand font-label text-sm sm:text-base font-bold whitespace-nowrap transition-transform duration-150 hover:-translate-y-0.5 hover:bg-golden-sand hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand"
             >
               <span>استكشف المسيرة التاريخية</span>
-              <ArrowDownLeft className="w-4 h-4 transition-transform duration-150 group-hover:-translate-x-0.5 group-hover:translate-y-0.5" />
-            </motion.a>
+              <ArrowLeft className="w-4 h-4 transition-transform duration-150 group-hover:-translate-x-1" />
+            </AppLink>
 
             <motion.a
               href="#pillars"

@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>استوديو التصميم — يوم بدينا (ويب)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'golden-sand': '#C8A45D',
+        'saudi-green': '#0E6B47',
+        'earthy-brown': '#5C3D2E',
+        'light-primary': '#002819',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#06402B',
+        'light-on-primary-container': '#77AC90',
+        'light-secondary': '#775A1A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD589',
+        'light-on-secondary-container': '#775B1B',
+        'light-tertiary': '#4B001D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#730030',
+        'light-on-tertiary-container': '#FF7197',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#9CD2B5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-turquoise': '#00696C',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#6FF6FA',
+        'light-on-turquoise-container': '#002021',
+        'light-lavender': '#6450A5',
+        'light-on-lavender': '#FFFFFF',
+        'light-lavender-container': '#E8DEFF',
+        'light-on-lavender-container': '#20005F',
+        'light-mustard': '#775A00',
+        'light-on-mustard': '#FFFFFF',
+        'light-mustard-container': '#FFDF97',
+        'light-on-mustard-container': '#251A00',
+        'light-terracotta': '#A23E26',
+        'light-on-terracotta': '#FFFFFF',
+        'light-terracotta-container': '#FFDAD2',
+        'light-on-terracotta-container': '#3C0700',
+        'light-lime': '#366B00',
+        'light-on-lime': '#FFFFFF',
+        'light-lime-container': '#B5F480',
+        'light-on-lime-container': '#0C2000',
+        'light-burgundy': '#AA2F56',
+        'light-on-burgundy': '#FFFFFF',
+        'light-burgundy-container': '#FFD9DF',
+        'light-on-burgundy-container': '#3F0017',
+        'dark-primary': '#9CD2B5',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#06402B',
+        'dark-on-primary-container': '#77AC90',
+        'dark-secondary': '#E8C177',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5F4504',
+        'dark-on-secondary-container': '#D9B36B',
+        'dark-tertiary': '#FFB1C1',
+        'dark-on-tertiary': '#66002A',
+        'dark-tertiary-container': '#730030',
+        'dark-on-tertiary-container': '#FF7197',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2C2A22',
+        'dark-surface-container-highest': '#37352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#356850',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-turquoise': '#4CDADD',
+        'dark-on-turquoise': '#003738',
+        'dark-turquoise-container': '#004F51',
+        'dark-on-turquoise-container': '#6FF6FA',
+        'dark-lavender': '#CDBDFF',
+        'dark-on-lavender': '#351F73',
+        'dark-lavender-container': '#4C388B',
+        'dark-on-lavender-container': '#E8DEFF',
+        'dark-mustard': '#EFC148',
+        'dark-on-mustard': '#3E2E00',
+        'dark-mustard-container': '#5A4400',
+        'dark-on-mustard-container': '#FFDF97',
+        'dark-terracotta': '#FFB4A2',
+        'dark-on-terracotta': '#621100',
+        'dark-terracotta-container': '#822710',
+        'dark-on-terracotta-container': '#FFDAD2',
+        'dark-lime': '#9AD867',
+        'dark-on-lime': '#193800',
+        'dark-lime-container': '#275000',
+        'dark-on-lime-container': '#B5F480',
+        'dark-burgundy': '#FFB1C1',
+        'dark-on-burgundy': '#66002A',
+        'dark-burgundy-container': '#8A133F',
+        'dark-on-burgundy-container': '#FFD9DF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'heritage-float': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'heritage-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'heritage-float': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-golden-sand">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../landing-desktop/LandingDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+            <path d="M32 52C32 42 32 28 32 16M32 42C24 40 19 35 17 28M32 42C40 40 45 35 47 28M24 52H40" stroke="#C8A45D" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">يوم بدينا</span>
+        </a>
+        <nav aria-label="التنقل الرئيسي" class="flex items-center gap-gutter-lg">
+          <a href="../landing-desktop/LandingDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="../story-desktop/StoryDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">حكاية التأسيس</a>
+          <a href="../regions-desktop/RegionsDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">تراث المملكة</a>
+          <a href="../past-life-desktop/PastLifeDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">عِش الماضي</a>
+          <a href="../quiz-desktop/QuizDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">الاختبار</a>
+          <a href="../studio-desktop/StudioDesktop.html" class="font-label text-label-lg text-golden-sand border-b-2 border-golden-sand py-gutter-xs" data-design-text-token="label-lg">استوديو التصميم</a>
+          <a href="../challenge-desktop/ChallengeDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">تحدي الأصدقاء</a>
+          <a href="../gallery-desktop/GalleryDesktop.html" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand" data-design-text-token="label-lg">مكتبة التراث</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+      <section class="bg-light-mustard text-light-on-mustard py-section-sm border-b-2 border-golden-sand">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm opacity-90" data-design-text-token="label-sm">أداة تصميم تفاعلية</span>
+            <h1 class="font-display text-display-md" data-design-text-token="display-md">استوديو تصميم بطاقة التأسيس</h1>
+          </div>
+          <p class="font-body text-body-md max-w-md opacity-95" data-design-text-token="body-md">
+            صمّم بطاقتك التراثية الخاصة باسمك، واختر القالب والزخارف النجدية وألوان الهوية وشاركها مع من تحب.
+          </p>
+        </div>
+      </section>
+
+      <section class="max-w-7xl mx-auto w-full px-gutter-xl py-section-lg grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Controls Panel (5 cols) -->
+        <div class="col-span-5 p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="card-name-input" class="font-label text-label-lg text-light-primary">الاسم على البطاقة</label>
+            <input id="card-name-input" type="text" value="عبدالله بن محمد" placeholder="اكتب اسمك هنا..." class="rounded-lg border-light-outline-variant bg-light-surface-container-low font-body text-body-md focus:ring-golden-sand focus:border-golden-sand">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="card-phrase-select" class="font-label text-label-lg text-light-primary">عبارة التهنئة</label>
+            <select id="card-phrase-select" class="rounded-lg border-light-outline-variant bg-light-surface-container-low font-body text-body-md focus:ring-golden-sand focus:border-golden-sand">
+              <option value="يوم بدينا.. ثلاثة قرون من العزة والأصالة">يوم بدينا.. ثلاثة قرون من العزة والأصالة</option>
+              <option value="دام عزّك يا وطن المجد والتاريخ">دام عزّك يا وطن المجد والتاريخ</option>
+              <option value="من الدرعية انطلقت الحكاية.. كل عام والوطن بخير">من الدرعية انطلقت الحكاية.. كل عام والوطن بخير</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-lg text-light-primary">قالب الهوية واللون</span>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" data-theme="bg-light-primary-container text-light-on-primary" class="tpl-btn p-gutter-sm rounded-lg bg-light-primary-container text-light-on-primary border-2 border-golden-sand font-label text-label-sm">الزمردي</button>
+              <button type="button" data-theme="bg-light-turquoise text-light-on-turquoise" class="tpl-btn p-gutter-sm rounded-lg bg-light-turquoise text-light-on-turquoise font-label text-label-sm">الفيروزي</button>
+              <button type="button" data-theme="bg-light-lavender text-light-on-lavender" class="tpl-btn p-gutter-sm rounded-lg bg-light-lavender text-light-on-lavender font-label text-label-sm">الخزامي</button>
+              <button type="button" data-theme="bg-light-terracotta text-light-on-terracotta" class="tpl-btn p-gutter-sm rounded-lg bg-light-terracotta text-light-on-terracotta font-label text-label-sm">الطيني</button>
+              <button type="button" data-theme="bg-light-burgundy text-light-on-burgundy" class="tpl-btn p-gutter-sm rounded-lg bg-light-burgundy text-light-on-burgundy font-label text-label-sm">العنابي</button>
+              <button type="button" data-theme="bg-light-mustard text-light-on-mustard" class="tpl-btn p-gutter-sm rounded-lg bg-light-mustard text-light-on-mustard font-label text-label-sm">الخردلي</button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input id="najdi-frame-toggle" type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-golden-sand">
+              <span class="font-label text-label-lg text-light-primary">إطار النقوش النجدية</span>
+            </label>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <button id="save-card-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded-full bg-light-primary text-light-on-primary border border-golden-sand font-label text-label-lg hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download</span>
+              <span>حفظ البطاقة</span>
+            </button>
+            <button id="share-card-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-golden-sand hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">share</span>
+              <span>مشاركة</span>
+            </button>
+          </div>
+          <p id="studio-toast" hidden class="text-center font-label text-label-sm text-light-primary bg-light-secondary-container p-gutter-sm rounded-md">تم تجهيز بطاقتك التراثية للمشاركة!</p>
+        </div>
+
+        <!-- Live Preview Canvas (7 cols) -->
+        <div class="col-span-7 flex flex-col items-center justify-center p-gutter-xl rounded-xl bg-light-surface-container border border-light-outline-variant">
+          <div id="preview-card" class="w-full max-w-xl p-gutter-xl rounded-xl bg-light-primary-container text-light-on-primary border-4 border-golden-sand shadow-xl flex flex-col items-center text-center gap-gutter-lg relative">
+            <div id="preview-inner-border" class="w-full p-gutter-xl rounded-lg border-2 border-dashed border-golden-sand/70 flex flex-col items-center gap-gutter-md">
+              <svg width="88" height="88" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                <rect x="6" y="6" width="188" height="188" rx="12" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+                <path d="M72 164C88 164 95 148 96 128V52H104V128C105 148 112 164 128 164H72Z" fill="#77AC90"></path>
+                <path d="M96 132C76 132 62 120 56 104M104 132C124 132 138 120 144 104M96 104C78 102 64 90 58 72M104 104C122 102 136 90 142 72" stroke="#77AC90" stroke-width="6" stroke-linecap="round"></path>
+                <ellipse cx="100" cy="36" rx="6" ry="11" fill="#C8A45D"></ellipse>
+              </svg>
+              <span class="font-label text-label-sm text-golden-sand">22 فبراير — يوم التأسيس السعودي</span>
+              <h2 id="preview-phrase" class="font-display text-headline-lg text-balance" data-design-text-token="headline-lg">
+                يوم بدينا.. ثلاثة قرون من العزة والأصالة
+              </h2>
+              <div class="pt-gutter-md border-t border-golden-sand/50 w-48">
+                <span class="block font-label text-label-sm opacity-80">باسم</span>
+                <span id="preview-name" class="block font-headline text-headline-md text-golden-sand mt-gutter-xs">عبدالله بن محمد</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-golden-sand py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between">
+        <span class="font-headline text-title-lg text-golden-sand">يوم التأسيس السعودي — 1727م</span>
+        <a href="../references-desktop/ReferencesDesktop.html" class="font-label text-label-sm text-light-surface-dim hover:text-golden-sand underline">المصادر والمراجع</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const nameIn = document.getElementById('card-name-input');
+      const phraseSel = document.getElementById('card-phrase-select');
+      const frameChk = document.getElementById('najdi-frame-toggle');
+      const card = document.getElementById('preview-card');
+      const inner = document.getElementById('preview-inner-border');
+      nameIn.addEventListener('input', () => { document.getElementById('preview-name').textContent = nameIn.value || 'اسمك الكريم'; });
+      phraseSel.addEventListener('change', () => { document.getElementById('preview-phrase').textContent = phraseSel.value; });
+      frameChk.addEventListener('change', () => { inner.classList.toggle('border-2', frameChk.checked); inner.classList.toggle('border-dashed', frameChk.checked); });
+      document.querySelectorAll('.tpl-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          card.className = 'w-full max-w-xl p-gutter-xl rounded-xl border-4 border-golden-sand shadow-xl flex flex-col items-center text-center gap-gutter-lg relative ' + btn.dataset.theme;
+        });
+      });
+      ['save-card-btn', 'share-card-btn'].forEach(id => {
+        document.getElementById(id).addEventListener('click', () => {
+          document.getElementById('studio-toast').hidden = false;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
