@@ -1,0 +1,553 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>يوم التأسيس السعودي — الصفحة الرئيسية (ويب)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'golden-sand': '#C8A45D',
+        'saudi-green': '#0E6B47',
+        'earthy-brown': '#5C3D2E',
+        'light-primary': '#002819',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#06402B',
+        'light-on-primary-container': '#77AC90',
+        'light-secondary': '#775A1A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDD589',
+        'light-on-secondary-container': '#775B1B',
+        'light-tertiary': '#4B001D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#730030',
+        'light-on-tertiary-container': '#FF7197',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9EE',
+        'light-on-background': '#1E1B14',
+        'light-surface': '#FFF9EE',
+        'light-surface-dim': '#E0D9CD',
+        'light-surface-bright': '#FFF9EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF3E6',
+        'light-surface-container': '#F4EDE1',
+        'light-surface-container-high': '#EEE7DB',
+        'light-surface-container-highest': '#E8E2D5',
+        'light-on-surface': '#1E1B14',
+        'light-surface-variant': '#DCE5DD',
+        'light-on-surface-variant': '#404943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#333028',
+        'light-inverse-on-surface': '#F7F0E3',
+        'light-inverse-primary': '#9CD2B5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-turquoise': '#00696C',
+        'light-on-turquoise': '#FFFFFF',
+        'light-turquoise-container': '#6FF6FA',
+        'light-on-turquoise-container': '#002021',
+        'light-lavender': '#6450A5',
+        'light-on-lavender': '#FFFFFF',
+        'light-lavender-container': '#E8DEFF',
+        'light-on-lavender-container': '#20005F',
+        'light-mustard': '#775A00',
+        'light-on-mustard': '#FFFFFF',
+        'light-mustard-container': '#FFDF97',
+        'light-on-mustard-container': '#251A00',
+        'light-terracotta': '#A23E26',
+        'light-on-terracotta': '#FFFFFF',
+        'light-terracotta-container': '#FFDAD2',
+        'light-on-terracotta-container': '#3C0700',
+        'light-lime': '#366B00',
+        'light-on-lime': '#FFFFFF',
+        'light-lime-container': '#B5F480',
+        'light-on-lime-container': '#0C2000',
+        'light-burgundy': '#AA2F56',
+        'light-on-burgundy': '#FFFFFF',
+        'light-burgundy-container': '#FFD9DF',
+        'light-on-burgundy-container': '#3F0017',
+        'dark-primary': '#9CD2B5',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#06402B',
+        'dark-on-primary-container': '#77AC90',
+        'dark-secondary': '#E8C177',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5F4504',
+        'dark-on-secondary-container': '#D9B36B',
+        'dark-tertiary': '#FFB1C1',
+        'dark-on-tertiary': '#66002A',
+        'dark-tertiary-container': '#730030',
+        'dark-on-tertiary-container': '#FF7197',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130C',
+        'dark-on-background': '#E8E2D5',
+        'dark-surface': '#15130C',
+        'dark-surface-dim': '#15130C',
+        'dark-surface-bright': '#3C3930',
+        'dark-surface-container-lowest': '#100E07',
+        'dark-surface-container-low': '#1E1B14',
+        'dark-surface-container': '#221F18',
+        'dark-surface-container-high': '#2C2A22',
+        'dark-surface-container-highest': '#37352C',
+        'dark-on-surface': '#E8E2D5',
+        'dark-surface-variant': '#404943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8A938C',
+        'dark-outline-variant': '#404943',
+        'dark-inverse-surface': '#E8E2D5',
+        'dark-inverse-on-surface': '#333028',
+        'dark-inverse-primary': '#356850',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-turquoise': '#4CDADD',
+        'dark-on-turquoise': '#003738',
+        'dark-turquoise-container': '#004F51',
+        'dark-on-turquoise-container': '#6FF6FA',
+        'dark-lavender': '#CDBDFF',
+        'dark-on-lavender': '#351F73',
+        'dark-lavender-container': '#4C388B',
+        'dark-on-lavender-container': '#E8DEFF',
+        'dark-mustard': '#EFC148',
+        'dark-on-mustard': '#3E2E00',
+        'dark-mustard-container': '#5A4400',
+        'dark-on-mustard-container': '#FFDF97',
+        'dark-terracotta': '#FFB4A2',
+        'dark-on-terracotta': '#621100',
+        'dark-terracotta-container': '#822710',
+        'dark-on-terracotta-container': '#FFDAD2',
+        'dark-lime': '#9AD867',
+        'dark-on-lime': '#193800',
+        'dark-lime-container': '#275000',
+        'dark-on-lime-container': '#B5F480',
+        'dark-burgundy': '#FFB1C1',
+        'dark-on-burgundy': '#66002A',
+        'dark-burgundy-container': '#8A133F',
+        'dark-on-burgundy-container': '#FFD9DF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'heritage-float': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'heritage-float': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'heritage-float': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@500;600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .tree-float { animation: gentleFloat 6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .tree-float { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar (Desktop) -->
+    <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-golden-sand">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-xl">
+        <a href="#hero" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand rounded-md">
+          <svg width="40" height="40" viewBox="0 0 64 64" fill="none" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+            <path d="M32 52C32 42 32 28 32 16M32 42C24 40 19 35 17 28M32 42C40 40 45 35 47 28M32 32C25 30 21 25 20 19M32 32C39 30 43 25 44 19M24 52H40" stroke="#C8A45D" stroke-width="2.4" stroke-linecap="round"></path>
+            <circle cx="17" cy="24" r="2.2" fill="#77AC90"></circle>
+            <circle cx="47" cy="24" r="2.2" fill="#77AC90"></circle>
+            <circle cx="32" cy="12" r="2.5" fill="#C8A45D"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-on-primary leading-tight" data-design-text-token="headline-sm">يوم التأسيس السعودي</span>
+            <span class="font-mono text-label-sm text-golden-sand tabular-nums" data-design-text-token="label-sm">1139هـ — 1727م</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="flex items-center gap-gutter-xl">
+          <a href="#hero" class="font-label text-label-lg text-golden-sand border-b-2 border-golden-sand py-gutter-xs" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="#pillars" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand transition-colors duration-state-change" data-design-text-token="label-lg">ركائز الهوية</a>
+          <a href="#timeline" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand transition-colors duration-state-change" data-design-text-token="label-lg">المسيرة التاريخية</a>
+          <a href="#craft" class="font-label text-label-lg text-light-on-primary hover:text-golden-sand transition-colors duration-state-change" data-design-text-token="label-lg">الاختبار الثقافي</a>
+        </nav>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#timeline" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary border border-golden-sand transition-colors duration-state-change ease-state-change hover:bg-golden-sand hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">استكشف المسيرة</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Hero Section: Emerald Heritage Stage + Tree of Life -->
+      <section id="hero" class="relative overflow-hidden bg-light-primary text-light-on-primary py-section-lg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkgarGD67lrE2GVTYSxlMZ-CEZ96DAIJUATInEn74QM3FYVbvrmMAu1S7MKoieUjTdeJ5nwJH0g2Y0GPYyegBDeuWkG81lay2ZHwacToX_oEPgUdOk16Ur9qloJwWf8jlx7fTVlEq8NtDFUBQcdCWKGi8qJr9rCNExlWGQfZ2cqdmkVlzXcD_M40mMe-bBUBKvJJPGhg3X8PWRgTilfL1MmhvAGn1PHtyajnIIWb38S3AkFj2nPmUwwn8Bag" alt="مسرح التراث السعودي بالستائر الزمردية ونقوش السدو والفخاريات" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <div class="absolute inset-0 bg-gradient-to-l from-light-primary/95 via-light-primary-container/85 to-light-primary/70"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 items-center gap-gutter-xl">
+          <!-- Right Column (RTL Start): Editorial Headline & CTAs -->
+          <div class="col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-golden-sand">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">1139هـ / 1727م — يوم بدينا</span>
+            </span>
+
+            <h1 class="font-display text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">
+              جذورٌ راسخة منذ ثلاثة قرون من العزة والأصالة
+            </h1>
+
+            <p class="font-body text-body-lg text-light-surface-dim max-w-prose text-pretty" data-design-text-token="body-lg">
+              من قلب الدرعية انطلقت مسيرة الوحدة والاستقرار على يد الإمام محمد بن سعود، لتزهر ثقافة سعودية متجددة تجمع بين عراقة العمارة النجدية ودفء الضيافة وطموح المستقبل.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#timeline" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-secondary text-light-on-secondary border border-golden-sand transition-colors duration-state-change ease-state-change hover:bg-golden-sand hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">استكشف المسيرة التاريخية</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#pillars" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-surface-container-lowest text-light-primary border border-golden-sand transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">اكتشف ركائز الهوية</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Left Column (RTL End): Central Tree of Life Heritage Panel -->
+          <div class="col-span-5 flex justify-center">
+            <div class="p-gutter-xl rounded-xl bg-light-primary-container/95 border-2 border-golden-sand shadow-2xl tree-float flex flex-col items-center gap-gutter-md">
+              <svg width="260" height="260" viewBox="0 0 200 200" fill="none" role="img" aria-label="شعار شجرة الحياة المستوحى من الزخارف النجدية">
+                <rect x="6" y="6" width="188" height="188" rx="12" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+                <rect x="16" y="16" width="168" height="168" rx="8" stroke="#77AC90" stroke-width="1.2" stroke-dasharray="6 4"></rect>
+                <polygon points="16,16 34,16 16,34" fill="#C8A45D"></polygon>
+                <polygon points="184,16 166,16 184,34" fill="#C8A45D"></polygon>
+                <polygon points="16,184 34,184 16,166" fill="#C8A45D"></polygon>
+                <polygon points="184,184 166,184 184,166" fill="#C8A45D"></polygon>
+                <path d="M72 164C88 164 95 148 96 128V52H104V128C105 148 112 164 128 164H72Z" fill="#77AC90"></path>
+                <path d="M96 132C76 132 62 120 56 104" stroke="#77AC90" stroke-width="6" stroke-linecap="round"></path>
+                <path d="M104 132C124 132 138 120 144 104" stroke="#77AC90" stroke-width="6" stroke-linecap="round"></path>
+                <path d="M96 104C78 102 64 90 58 72" stroke="#77AC90" stroke-width="5.5" stroke-linecap="round"></path>
+                <path d="M104 104C122 102 136 90 142 72" stroke="#77AC90" stroke-width="5.5" stroke-linecap="round"></path>
+                <path d="M96 76C84 72 76 62 74 48" stroke="#77AC90" stroke-width="4.5" stroke-linecap="round"></path>
+                <path d="M104 76C116 72 124 62 126 48" stroke="#77AC90" stroke-width="4.5" stroke-linecap="round"></path>
+                <ellipse cx="48" cy="96" rx="10" ry="5" transform="rotate(-30 48 96)" fill="#C8A45D"></ellipse>
+                <ellipse cx="152" cy="96" rx="10" ry="5" transform="rotate(30 152 96)" fill="#C8A45D"></ellipse>
+                <ellipse cx="52" cy="64" rx="10" ry="5" transform="rotate(-25 52 64)" fill="#C8A45D"></ellipse>
+                <ellipse cx="148" cy="64" rx="10" ry="5" transform="rotate(25 148 64)" fill="#C8A45D"></ellipse>
+                <ellipse cx="70" cy="42" rx="9" ry="4.5" transform="rotate(-45 70 42)" fill="#77AC90"></ellipse>
+                <ellipse cx="130" cy="42" rx="9" ry="4.5" transform="rotate(45 130 42)" fill="#77AC90"></ellipse>
+                <ellipse cx="100" cy="36" rx="6" ry="11" fill="#C8A45D"></ellipse>
+                <circle cx="68" cy="112" r="3.5" fill="#C8A45D"></circle>
+                <circle cx="132" cy="112" r="3.5" fill="#C8A45D"></circle>
+                <circle cx="76" cy="84" r="3.5" fill="#C8A45D"></circle>
+                <circle cx="124" cy="84" r="3.5" fill="#C8A45D"></circle>
+              </svg>
+              <span class="font-label text-label-sm text-golden-sand" data-design-text-token="label-sm">شعار شجرة الحياة النجدية</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: The 6 Cultural Pillars (Inspired by Reference 2) -->
+      <section id="pillars" class="max-w-7xl mx-auto w-full px-gutter-xl py-section-lg">
+        <div class="flex items-end justify-between gap-gutter-xl mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-prose">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">قيمنا الأصيلة</span>
+            <h2 class="font-display text-display-md text-light-primary text-balance" data-design-text-token="display-md">
+              ست ركائز تصنع هويتنا السعودية
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+            ألوان مستلهمة من النسيج السعودي التراثي، تجسّد الكرم والجود والرؤية والفزعة والأصالة والطموح.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Pillar 1: Turquoise -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#timeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-turquoise text-light-on-turquoise border border-golden-sand/40 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">عزّنا بكرمنا</h3>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">coffee</span>
+            </header>
+            <p class="font-body text-body-md opacity-95" data-design-text-token="body-md">
+              القهوة السعودية والمجلس المفتوح عنوان الضيافة والحفاوة المتوارثة عبر الأجيال.
+            </p>
+          </a>
+
+          <!-- Pillar 2: Lavender -->
+          <a href="#timeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-lavender text-light-on-lavender border border-golden-sand/40 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">عزّنا بجودنا</h3>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volunteer_activism</span>
+            </header>
+            <p class="font-body text-body-md opacity-95" data-design-text-token="body-md">
+              العطاء السخي والتكافل الاجتماعي الذي يجمع أبناء الوطن في كل الظروف.
+            </p>
+          </a>
+
+          <!-- Pillar 3: Mustard -->
+          <a href="#timeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-mustard text-light-on-mustard border border-golden-sand/40 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">عزّنا برؤيتنا</h3>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">explore</span>
+            </header>
+            <p class="font-body text-body-md opacity-95" data-design-text-token="body-md">
+              بصيرة القادة واستشراف المستقبل لبناء دولة متماسكة مزدهرة.
+            </p>
+          </a>
+
+          <!-- Pillar 4: Terracotta -->
+          <a href="#timeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-terracotta text-light-on-terracotta border border-golden-sand/40 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">عزّنا بفزعتنا</h3>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">handshake</span>
+            </header>
+            <p class="font-body text-body-md opacity-95" data-design-text-token="body-md">
+              التلاحم والمبادرة والشهامة التي توحّد الصف عند الشدائد والمواقف.
+            </p>
+          </a>
+
+          <!-- Pillar 5: Lime -->
+          <a href="#timeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-lime text-light-on-lime border border-golden-sand/40 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">عزّنا بأصالتنا</h3>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">park</span>
+            </header>
+            <p class="font-body text-body-md opacity-95" data-design-text-token="body-md">
+              تمسّكنا بجذورنا وتراثنا النجدي وفنوننا الشعبية في حاضرنا المتجدد.
+            </p>
+          </a>
+
+          <!-- Pillar 6: Burgundy -->
+          <a href="#timeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-light-burgundy text-light-on-burgundy border border-golden-sand/40 transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md" data-design-text-token="headline-md">عزّنا بطموحنا</h3>
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">landscape</span>
+            </header>
+            <p class="font-body text-body-md opacity-95" data-design-text-token="body-md">
+              همة تعانق السماء لإنجاز المشاريع الكبرى وصناعة الغد المشرق.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 3: Interactive Historical Timeline -->
+      <section id="timeline" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">الخط الزمني</span>
+            <h2 class="font-display text-display-md text-light-primary" data-design-text-token="display-md">
+              محطات التأسيس عبر ثلاثة قرون
+            </h2>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+            <div role="tablist" aria-label="حقب الدولة السعودية" class="inline-flex items-center gap-gutter-sm p-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant w-fit">
+              <button role="tab" id="desk-tab-era-1" aria-selected="true" aria-controls="desk-panel-era-1" tabindex="0" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">الدولة الأولى (1727م)</span>
+              </button>
+              <button role="tab" id="desk-tab-era-2" aria-selected="false" aria-controls="desk-panel-era-2" tabindex="-1" class="px-gutter-lg py-gutter-sm rounded-full text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">الدولة الثانية (1824م)</span>
+              </button>
+              <button role="tab" id="desk-tab-era-3" aria-selected="false" aria-controls="desk-panel-era-3" tabindex="-1" class="px-gutter-lg py-gutter-sm rounded-full text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">المملكة العربية السعودية (1932م)</span>
+              </button>
+            </div>
+
+            <div role="tabpanel" id="desk-panel-era-1" aria-labelledby="desk-tab-era-1" tabindex="0">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+                <div class="col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKy9nFTxnCgTC1QF6dBDXi0LL3xYSOKAsKV-UIEeyKOJvVRl33dit0QmYcpBMVRNRGv_ez8WHxkgN3e8mL5bobP6KNZCBU3oK0qtT1ukWJ3gFES8pC0kgtVcU8hx0PbwgZgNbdDwtxzcYZOGOu4aHN9cfr1bdZzoprT_-3WtT0vegO8EwAbNdeLgeVtI5rv_S1O5CH1fIO3_OA9gjYpqQQKi1hfQvg6eajQ1gy73phaHPga8JOag1NmqVlxHyT" alt="عمارة الدرعية التاريخية في حي الطريف" class="w-full h-72 object-cover rounded-lg">
+                </div>
+                <div class="col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">1139هـ / 1727م — الدرعية</span>
+                  <h3 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">انطلاقة الدولة السعودية الأولى</h3>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+                    تولى الإمام محمد بن سعود الحكم في الدرعية، فأرسى دعائم دولةٍ قوية عمّ معها الأمن والاستقرار، وازدهرت العمارة النجدية والعلوم والتجارة في أرجاء الجزيرة العربية.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div role="tabpanel" id="desk-panel-era-2" aria-labelledby="desk-tab-era-2" tabindex="0" hidden>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+                <div class="col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCN9W6GuM3UX97JuA5b55A84jJ9r8-OB80ZcpmSYqMlKxHHHRhQDANlZ0HzN8hIbhQw6z5BkCJKH-a510lz03U_KnQhgWNhVM4SQQJ0ydcK_SQX1qAY4KRkKjcxiPYVuOXXXgwVMHN5wsRiP015YCLDMUb0HY1dBdmRGkjki3CaGpsx-UXUEBxgJCPCvYlMEMKijp5cRXpyf5PaPv_6Gc-XNFTohfSjQ2bMD1Wc5q9OjfaWzf6gzufHiBdiALiO5PdpQg" alt="التراث السعودي والسدو والضيافة الأصيلة" class="w-full h-72 object-cover rounded-lg">
+                </div>
+                <div class="col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">1240هـ / 1824م — الرياض</span>
+                  <h3 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">تأسيس الدولة السعودية الثانية</h3>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+                    أعاد الإمام تركي بن عبدالله بناء الدولة واتخذ الرياض عاصمة، لتستمر مسيرة الاستقرار والأمن والوحدة والحفاظ على الإرث الثقافي الأصيل.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div role="tabpanel" id="desk-panel-era-3" aria-labelledby="desk-tab-era-3" tabindex="0" hidden>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="grid grid-cols-12 gap-gutter-xl items-center p-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+                <div class="col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCkgarGD67lrE2GVTYSxlMZ-CEZ96DAIJUATInEn74QM3FYVbvrmMAu1S7MKoieUjTdeJ5nwJH0g2Y0GPYyegBDeuWkG81lay2ZHwacToX_oEPgUdOk16Ur9qloJwWf8jlx7fTVlEq8NtDFUBQcdCWKGi8qJr9rCNExlWGQfZ2cqdmkVlzXcD_M40mMe-bBUBKvJJPGhg3X8PWRgTilfL1MmhvAGn1PHtyajnIIWb38S3AkFj2nPmUwwn8Bag" alt="منصة التراث السعودي المعاصر" class="w-full h-72 object-cover rounded-lg">
+                </div>
+                <div class="col-span-7 flex flex-col gap-gutter-md">
+                  <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">1351هـ / 1932م</span>
+                  <h3 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">توحيد المملكة العربية السعودية</h3>
+                  <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+                    بقيادة الملك عبدالعزيز بن عبدالرحمن آل سعود، توحدت أرجاء الوطن تحت راية واحدة، لتبدأ نهضة حضارية شاملة ترتكز على إرث التأسيس.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Cultural Quiz Invitation Card -->
+      <section id="craft" class="max-w-7xl mx-auto w-full px-gutter-xl py-section-lg">
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex items-center justify-between gap-gutter-xl p-gutter-xl rounded-xl bg-light-primary-container text-light-on-primary border-2 border-golden-sand">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <div class="flex items-center gap-gutter-md">
+              <h2 class="font-headline text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">اختبر ثقافتك التأسيسية</h2>
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-8 h-8 px-gutter-sm rounded-full bg-golden-sand text-light-primary tabular-nums">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">6</span>
+              </span>
+            </div>
+            <p class="font-body text-body-lg text-light-surface-dim" data-design-text-token="body-lg">
+              تحدٍ ثقافي تفاعلي من ستة أسئلة حول رموز يوم التأسيس، الأزياء التقليدية، والعمارة النجدية.
+            </p>
+          </div>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-secondary text-light-on-secondary border border-golden-sand transition-colors duration-state-change ease-state-change hover:bg-golden-sand hover:text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">quiz</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">ابدأ الاختبار الثقافي</span>
+          </button>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer with Tree of Life Emblem -->
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-golden-sand py-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-xl">
+        <div class="flex items-center gap-gutter-md">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="8" stroke="#C8A45D" stroke-width="2" fill="#06402B"></rect>
+            <path d="M32 52C32 42 32 28 32 16M32 42C24 40 19 35 17 28M32 42C40 40 45 35 47 28M32 32C25 30 21 25 20 19M32 32C39 30 43 25 44 19M24 52H40" stroke="#C8A45D" stroke-width="2.4" stroke-linecap="round"></path>
+            <circle cx="32" cy="12" r="2.5" fill="#C8A45D"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-golden-sand" data-design-text-token="headline-sm">يوم التأسيس السعودي</span>
+            <span class="font-body text-body-md text-light-surface-dim" data-design-text-token="body-md">ثلاثة قرون من العزة والأصالة والوحدة — من الدرعية إلى كل أرجاء المملكة.</span>
+          </div>
+        </div>
+        <span class="font-mono text-mono-md text-golden-sand tabular-nums" data-design-text-token="mono-md">1139هـ — 1727م</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('[role="tab"]');
+      const panels = document.querySelectorAll('[role="tabpanel"]');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          panels.forEach(function (p) { p.hidden = true; });
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('text-light-on-surface-variant');
+          const targetId = tab.getAttribute('aria-controls');
+          const targetPanel = document.getElementById(targetId);
+          if (targetPanel) targetPanel.hidden = false;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
