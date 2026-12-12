@@ -1,10 +1,18 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowLeft, ArrowRight, CheckCircle2, MapPin, User } from 'lucide-react';
-import { TIMELINE_ERAS } from '../data/heritageData';
+import { TIMELINE_ERAS, type EraId } from '../data/heritageData';
 import { HeritageArtwork } from '../components/HeritageArtwork';
+import { PillarMotifPattern, type HeritagePatternType } from '../components/NajdiPatterns';
 import { SourcePopover } from '../components/SourcePopover';
 import { useMotionConfig } from '../hooks/useMotionConfig';
+
+const ERA_TAB_STYLE: Record<EraId, { pattern: HeritagePatternType; accent: string }> = {
+  'first-state': { pattern: 'diamonds', accent: '#7CE8E1' },
+  'second-state': { pattern: 'chevrons', accent: '#DCD5FA' },
+  'third-state': { pattern: 'arches', accent: '#F6A593' },
+  kingdom: { pattern: 'peaks', accent: '#F48FB1' },
+};
 
 export default function HistoryPage() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -17,8 +25,13 @@ export default function HistoryPage() {
   return (
     <div className="flex flex-col flex-1">
       {/* Page Hero Banner */}
-      <section className="bg-light-primary-container text-light-on-primary py-10 sm:py-12 border-b-2 border-golden-sand">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
+      <section className="relative overflow-hidden bg-light-primary-container text-light-on-primary py-10 sm:py-12 border-b-2 border-golden-sand">
+        <PillarMotifPattern type="royal-emerald" accentHex="#C8A45D" opacityClass="opacity-32" />
+        <div
+          className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/30 via-black/10 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
           <div className="flex flex-col gap-2 max-w-2xl">
             <span className="font-label text-xs sm:text-sm font-bold text-golden-sand">
               مسيرة ثلاثة قرون
@@ -63,6 +76,7 @@ export default function HistoryPage() {
         >
           {TIMELINE_ERAS.map((era, idx) => {
             const isActive = idx === activeIndex;
+            const tabTheme = ERA_TAB_STYLE[era.id];
             return (
               <button
                 key={era.id}
@@ -72,20 +86,33 @@ export default function HistoryPage() {
                 aria-selected={isActive}
                 aria-controls={`sp-${era.id}`}
                 onClick={() => setActiveIndex(idx)}
-                className={`flex flex-col items-start gap-1 p-4 sm:p-5 rounded-xl text-right transition-all duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand ${
+                className={`relative overflow-hidden flex flex-col items-start gap-1 p-4 sm:p-5 rounded-xl text-right transition-all duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand ${
                   isActive
-                    ? 'bg-light-primary text-light-on-primary border-2 border-golden-sand shadow-md'
+                    ? `${era.badgeClass} border-2 border-golden-sand shadow-md`
                     : 'bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high'
                 }`}
               >
+                {isActive && (
+                  <>
+                    <PillarMotifPattern
+                      type={tabTheme.pattern}
+                      accentHex={tabTheme.accent}
+                      opacityClass="opacity-35"
+                    />
+                    <div
+                      className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/25 via-transparent to-transparent"
+                      aria-hidden="true"
+                    />
+                  </>
+                )}
                 <span
-                  className={`font-mono text-xs sm:text-sm tabular-nums ${
-                    isActive ? 'text-golden-sand' : 'text-light-secondary'
+                  className={`relative z-10 font-mono text-xs sm:text-sm tabular-nums ${
+                    isActive ? 'opacity-90' : 'text-light-secondary'
                   }`}
                 >
                   {era.yearHijri.split('–')[0].trim()} / {era.mobileTabLabel}
                 </span>
-                <span className="font-headline text-sm sm:text-lg font-bold leading-snug">
+                <span className="relative z-10 font-headline text-sm sm:text-lg font-bold leading-snug">
                   {era.shortTabTitle}
                 </span>
               </button>

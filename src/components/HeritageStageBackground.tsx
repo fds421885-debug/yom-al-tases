@@ -136,19 +136,20 @@ export function HeritageStageBackground() {
       </motion.div>
 
       {/* Layer 3: Subtle Monumental Tree Aura behind Stage Center */}
-      <div className="absolute inset-0 flex items-center justify-center opacity-12">
+      <div className="absolute inset-0 flex items-center justify-center opacity-14">
         <svg width="620" height="620" viewBox="0 0 200 200" fill="none" className="translate-y-8">
           <circle cx="100" cy="100" r="88" stroke="#C8A45D" strokeWidth="0.6" strokeDasharray="3 5" />
-          <circle cx="100" cy="100" r="68" stroke="#77AC90" strokeWidth="0.6" />
+          <circle cx="100" cy="100" r="68" stroke="#B9E87C" strokeWidth="0.6" strokeOpacity="0.6" />
           <path
-            d="M78 160C90 160 96 146 97 128V56H103V128C104 146 110 160 122 160H78Z"
-            fill="#C8A45D"
-            fillOpacity="0.35"
+            d="M68 160 C82 158 92 146 94 124 L95 86 L105 86 L106 124 C108 146 118 158 132 160 H68Z"
+            fill="#B9E87C"
+            fillOpacity="0.32"
           />
-          <path d="M97 128C78 126 62 114 54 96" stroke="#C8A45D" strokeWidth="3" strokeLinecap="round" />
-          <path d="M103 128C122 126 138 114 146 96" stroke="#C8A45D" strokeWidth="3" strokeLinecap="round" />
-          <path d="M97 96C80 92 66 80 60 64" stroke="#77AC90" strokeWidth="2.5" strokeLinecap="round" />
-          <path d="M103 96C120 92 134 80 140 64" stroke="#77AC90" strokeWidth="2.5" strokeLinecap="round" />
+          <path d="M95 112 C80 112 63 108 49 95 C63 99 79 101 95 98 Z" fill="#C8A45D" fillOpacity="0.3" />
+          <path d="M105 112 C120 112 137 108 151 95 C137 99 121 101 105 98 Z" fill="#C8A45D" fillOpacity="0.3" />
+          <path d="M96 95 C79 88 64 76 52 62 C66 70 81 80 96 84 Z" fill="#B9E87C" fillOpacity="0.28" />
+          <path d="M104 95 C121 88 136 76 148 62 C134 70 119 80 104 84 Z" fill="#B9E87C" fillOpacity="0.28" />
+          <path d="M97 86 C93 72 86 60 76 50 M103 86 C107 72 114 60 124 50 M100 88 V52" stroke="#C8A45D" strokeWidth="2.5" strokeLinecap="round" strokeOpacity="0.45" />
         </svg>
       </div>
 

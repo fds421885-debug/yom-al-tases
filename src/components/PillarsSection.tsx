@@ -119,8 +119,12 @@ export function PillarsSection() {
             whileTap={prefersReducedMotion ? undefined : { scale: 0.985 }}
             className={`group relative overflow-hidden h-full text-right flex flex-col justify-between gap-5 p-6 sm:p-7 rounded-2xl border border-golden-sand/50 shadow-sm hover:shadow-xl transition-shadow duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-golden-sand cursor-pointer ${pillar.bgClass} ${pillar.textClass}`}
           >
-            {/* Custom Najdi Geometric Motif Background */}
-            <PillarMotifPattern type={pillar.patternType} accentHex={pillar.accentHex} />
+            {/* Woven Heritage Pattern Background matching Reference Strips */}
+            <PillarMotifPattern type={pillar.patternType} accentHex={pillar.accentHex} opacityClass="opacity-42" />
+            <div
+              className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+              aria-hidden="true"
+            />
 
             <div className="relative z-10 flex flex-col gap-3 w-full">
               <div className="flex items-center justify-between gap-3 w-full">
@@ -179,6 +183,11 @@ export function PillarsSection() {
                 <PillarMotifPattern
                   type={selectedPillar.patternType}
                   accentHex={selectedPillar.accentHex}
+                  opacityClass="opacity-35"
+                />
+                <div
+                  className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/30 via-black/10 to-transparent"
+                  aria-hidden="true"
                 />
 
                 <div className="relative z-10 flex items-start justify-between gap-3 sm:gap-4">

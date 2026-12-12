@@ -1,12 +1,22 @@
 import { useState } from 'react';
 import { Check, Download, Share2 } from 'lucide-react';
 import { TreeOfLifeSvg } from '../components/TreeOfLifeSvg';
+import { PillarMotifPattern, type HeritagePatternType } from '../components/NajdiPatterns';
 import {
   STUDIO_THEMES,
   renderGreetingCardCanvas,
   triggerBlobDownload,
 } from '../utils/canvasExport';
 import { SITE_ORIGIN } from '../router';
+
+const THEME_PATTERNS: Record<string, HeritagePatternType> = {
+  emerald: 'palms',
+  turquoise: 'diamonds',
+  lavender: 'chevrons',
+  terracotta: 'arches',
+  burgundy: 'peaks',
+  mustard: 'sunburst',
+};
 
 const CURATED_PHRASES = [
   'يوم بدينا.. ثلاثة قرون من العزة والأصالة',
@@ -96,8 +106,13 @@ export default function StudioPage() {
   return (
     <div className="flex flex-col flex-1">
       {/* Page Hero Banner */}
-      <section className="bg-light-mustard text-light-on-mustard py-10 sm:py-12 border-b-2 border-golden-sand">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
+      <section className="relative overflow-hidden bg-light-mustard text-light-on-mustard py-10 sm:py-12 border-b-2 border-golden-sand">
+        <PillarMotifPattern type="sunburst" accentHex="#EBCE7B" opacityClass="opacity-35" />
+        <div
+          className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
           <div className="flex flex-col gap-1.5">
             <span className="font-label text-xs sm:text-sm font-bold opacity-90">
               أداة تصميم تفاعلية
@@ -176,16 +191,17 @@ export default function StudioPage() {
             <span className="font-label text-sm font-bold text-light-primary">
               قالب الهوية واللون
             </span>
-            <div className="grid grid-cols-3 gap-2.5">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
               {STUDIO_THEMES.map((tpl) => {
                 const isSelected = tpl.id === activeTheme.id;
+                const pat = THEME_PATTERNS[tpl.id] || 'palms';
                 return (
                   <button
                     key={tpl.id}
                     type="button"
                     onClick={() => setThemeId(tpl.id)}
                     aria-pressed={isSelected}
-                    className={`py-2.5 px-3 rounded-xl font-label text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-1.5 transition-all cursor-pointer ${
+                    className={`relative overflow-hidden py-2.5 px-3 rounded-xl font-label text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-1.5 transition-all cursor-pointer ${
                       tpl.bgClass
                     } ${
                       isSelected
@@ -193,8 +209,13 @@ export default function StudioPage() {
                         : 'border border-black/15 opacity-90 hover:opacity-100'
                     }`}
                   >
-                    {isSelected && <Check className="w-3.5 h-3.5 shrink-0" />}
-                    <span>{tpl.label}</span>
+                    <PillarMotifPattern
+                      type={pat}
+                      accentHex={tpl.accentHex}
+                      opacityClass="opacity-32"
+                    />
+                    {isSelected && <Check className="relative z-10 w-3.5 h-3.5 shrink-0" />}
+                    <span className="relative z-10">{tpl.label}</span>
                   </button>
                 );
               })}
@@ -250,10 +271,19 @@ export default function StudioPage() {
         {/* Live Card Preview (7 cols) */}
         <div className="lg:col-span-7 flex flex-col items-center justify-center p-5 sm:p-10 rounded-2xl bg-light-surface-container border border-light-outline-variant">
           <div
-            className={`w-full max-w-xl p-6 sm:p-9 rounded-2xl border-4 border-golden-sand shadow-2xl flex flex-col items-center text-center relative transition-colors duration-200 ${activeTheme.bgClass}`}
+            className={`w-full max-w-xl p-6 sm:p-9 rounded-2xl border-4 border-golden-sand shadow-2xl flex flex-col items-center text-center relative overflow-hidden transition-colors duration-200 ${activeTheme.bgClass}`}
           >
+            <PillarMotifPattern
+              type={THEME_PATTERNS[activeTheme.id] || 'palms'}
+              accentHex={activeTheme.accentHex}
+              opacityClass="opacity-30"
+            />
             <div
-              className={`w-full p-6 sm:p-8 rounded-xl flex flex-col items-center gap-4 sm:gap-5 relative ${
+              className="absolute inset-0 pointer-events-none bg-gradient-to-b from-black/22 via-transparent to-black/22"
+              aria-hidden="true"
+            />
+            <div
+              className={`relative z-10 w-full p-6 sm:p-8 rounded-xl flex flex-col items-center gap-4 sm:gap-5 ${
                 showNajdiFrame ? 'border-2 border-dashed border-golden-sand/75' : ''
               }`}
             >

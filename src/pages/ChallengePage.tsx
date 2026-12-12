@@ -14,6 +14,7 @@ import {
   CHALLENGE_TRACKS,
   type ChallengeTrackId,
 } from '../data/heritageData';
+import { PillarMotifPattern, type HeritagePatternType } from '../components/NajdiPatterns';
 import { SourcePopover } from '../components/SourcePopover';
 import { buildHref, useRouter } from '../router';
 import {
@@ -28,6 +29,12 @@ import {
 } from '../utils/challengeCodec';
 
 const TRACK_ORDER: ChallengeTrackId[] = ['diriyah', 'attire-crafts', 'regions'];
+
+const TRACK_PATTERNS: Record<ChallengeTrackId, { pattern: HeritagePatternType; accent: string }> = {
+  diriyah: { pattern: 'royal-emerald', accent: '#C8A45D' },
+  'attire-crafts': { pattern: 'arches', accent: '#F6A593' },
+  regions: { pattern: 'diamonds', accent: '#7CE8E1' },
+};
 
 export default function ChallengePage() {
   const { search, navigate } = useRouter();
@@ -146,8 +153,13 @@ export default function ChallengePage() {
   return (
     <div className="flex flex-col flex-1">
       {/* Page Hero Banner */}
-      <section className="bg-light-burgundy text-light-on-burgundy py-10 sm:py-12 border-b-2 border-golden-sand">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
+      <section className="relative overflow-hidden bg-light-burgundy text-light-on-burgundy py-10 sm:py-12 border-b-2 border-golden-sand">
+        <PillarMotifPattern type="peaks" accentHex="#F48FB1" opacityClass="opacity-35" />
+        <div
+          className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
           <div className="flex flex-col gap-1.5">
             <span className="font-label text-xs sm:text-sm font-bold opacity-90">
               منافسة ثقافية شبابية
@@ -206,17 +218,27 @@ export default function ChallengePage() {
                 {TRACK_ORDER.map((id) => {
                   const t = CHALLENGE_TRACKS[id];
                   const isActive = id === selectedTrackId;
+                  const trackPat = TRACK_PATTERNS[id];
                   return (
                     <article
                       key={id}
                       onClick={() => setSelectedTrackId(id)}
-                      className={`p-5 sm:p-6 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-2 transition-all cursor-pointer ${
+                      className={`relative overflow-hidden p-5 sm:p-6 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-2 transition-all cursor-pointer ${
                         t.bgClass
                       } ${t.textClass} ${
                         isActive ? 'border-golden-sand shadow-lg' : 'border-transparent opacity-95'
                       }`}
                     >
-                      <div className="flex flex-col gap-1.5">
+                      <PillarMotifPattern
+                        type={trackPat.pattern}
+                        accentHex={trackPat.accent}
+                        opacityClass="opacity-38"
+                      />
+                      <div
+                        className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+                        aria-hidden="true"
+                      />
+                      <div className="relative z-10 flex flex-col gap-1.5">
                         <h3 className="font-headline text-lg sm:text-xl font-bold">
                           {t.title}
                         </h3>
@@ -230,7 +252,7 @@ export default function ChallengePage() {
                           e.stopPropagation();
                           startTrack(id);
                         }}
-                        className="px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary border border-golden-sand/60 font-label text-sm font-bold shrink-0 cursor-pointer hover:bg-golden-sand hover:text-light-primary transition-colors"
+                        className="relative z-10 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary border border-golden-sand/60 font-label text-sm font-bold shrink-0 cursor-pointer hover:bg-golden-sand hover:text-light-primary transition-colors"
                       >
                         ابدأ التحدي
                       </button>

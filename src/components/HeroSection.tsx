@@ -144,7 +144,7 @@ export function HeroSection({ introDone }: HeroSectionProps) {
             </div>
 
             <div className="relative z-10 flex items-center gap-3 text-xs sm:text-sm font-label text-golden-sand">
-              <span>لوحة شجرة الحياة · زخارف نجدية</span>
+              <span>زخرفة فنية لشجرة الحياة · عنصر تصميمي</span>
               <span aria-hidden="true">·</span>
               <span className="font-mono tabular-nums">1139هـ</span>
             </div>

@@ -27,11 +27,15 @@ const GROUPS = [
       'unesco-turaif',
       'saudipedia-qasr-alhukm',
       'saudipedia-imam-turki-mosque',
+      'saudipedia-qasr-masmak',
       'whc-jeddah',
       'saudipedia-jeddah',
       'whc-ahsa',
       'saudipedia-ahsa',
+      'saudipedia-hima',
+      'saudipedia-aljouf-region',
       'saudipedia-unesco-ich',
+      'ich-ardah',
     ],
   },
   {
@@ -42,10 +46,34 @@ const GROUPS = [
       'saudipedia-logo',
       'saudipedia-coffee',
       'saudipedia-ardah',
-      'saudipedia-riyadh-attire',
-      'saudipedia-aljouf-attire',
       'saudipedia-sadu',
       'saudipedia-qatt',
+      'saudipedia-riyadh-attire',
+      'saudipedia-makkah-attire',
+      'saudipedia-east-attire',
+      'saudipedia-asir-attire',
+      'saudipedia-aljouf-attire',
+      'saudipedia-hail-attire',
+      'saudipedia-nb-attire',
+      'saudipedia-tabuk-attire',
+    ],
+  },
+  {
+    id: 'regional-foods-arts',
+    title: '4. المأكولات الشعبية والفنون الأدائية في المناطق',
+    defaultOpen: false,
+    ids: [
+      'saudipedia-riyadh-food',
+      'saudipedia-makkah-food',
+      'saudipedia-east-food',
+      'saudipedia-asir-food',
+      'saudipedia-aljouf-food',
+      'saudipedia-hail-food',
+      'saudipedia-nb-food',
+      'saudipedia-samri',
+      'saudipedia-khatwa',
+      'saudipedia-dahha',
+      'saudipedia-fjiri',
     ],
   },
 ];
@@ -98,9 +126,13 @@ export default function SourcesPage() {
                         <span className="font-label text-xs font-bold text-light-secondary">
                           {ref.organization}
                         </span>
-                        <span className="inline-flex items-center gap-1 text-xs font-label text-saudi-green shrink-0">
+                        <span
+                          className={`inline-flex items-center gap-1 text-xs font-label shrink-0 ${
+                            ref.verified ? 'text-saudi-green' : 'text-light-secondary'
+                          }`}
+                        >
                           <CheckCircle2 className="w-3.5 h-3.5" />
-                          <span>موثّق</span>
+                          <span>{ref.verified ? 'تم التحقق' : 'رابط رسمي'}</span>
                         </span>
                       </div>
                       <h2 className="font-headline text-base font-bold text-light-primary">

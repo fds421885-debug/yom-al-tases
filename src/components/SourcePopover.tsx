@@ -45,7 +45,7 @@ export function SourcePopover({
             <div className="flex items-center justify-between gap-3 px-5 py-4 bg-light-primary text-light-on-primary border-b border-golden-sand shrink-0">
               <div className="flex items-center gap-2">
                 <BookOpen className="w-4 h-4 text-golden-sand" />
-                <h3 className="font-headline text-base font-bold">المصادر الرسمية الموثّقة</h3>
+                <h3 className="font-headline text-base font-bold">المصادر والمراجع التاريخية</h3>
               </div>
               <button
                 type="button"

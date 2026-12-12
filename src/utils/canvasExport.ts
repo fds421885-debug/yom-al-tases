@@ -11,57 +11,57 @@ export interface StudioThemeOption {
 export const STUDIO_THEMES: StudioThemeOption[] = [
   {
     id: 'emerald',
-    label: 'الزمردي',
-    bgClass: 'bg-light-primary-container text-light-on-primary',
-    textClass: 'text-light-on-primary',
-    bgHex: '#06402B',
+    label: 'الأخضر التراثي',
+    bgClass: 'bg-light-lime text-light-on-lime',
+    textClass: 'text-light-on-lime',
+    bgHex: '#387016',
     textHex: '#FFFFFF',
-    accentHex: '#C8A45D',
+    accentHex: '#B9E87C',
   },
   {
     id: 'turquoise',
     label: 'الفيروزي',
     bgClass: 'bg-light-turquoise text-light-on-turquoise',
     textClass: 'text-light-on-turquoise',
-    bgHex: '#00696C',
+    bgHex: '#007D7C',
     textHex: '#FFFFFF',
-    accentHex: '#FDD589',
+    accentHex: '#7CE8E1',
   },
   {
     id: 'lavender',
     label: 'الخزامي',
     bgClass: 'bg-light-lavender text-light-on-lavender',
     textClass: 'text-light-on-lavender',
-    bgHex: '#6450A5',
+    bgHex: '#5B4CA0',
     textHex: '#FFFFFF',
-    accentHex: '#FDD589',
+    accentHex: '#DCD5FA',
   },
   {
     id: 'terracotta',
     label: 'الطيني',
     bgClass: 'bg-light-terracotta text-light-on-terracotta',
     textClass: 'text-light-on-terracotta',
-    bgHex: '#A23E26',
+    bgHex: '#AD3E2A',
     textHex: '#FFFFFF',
-    accentHex: '#FDD589',
+    accentHex: '#FFDAD2',
   },
   {
     id: 'burgundy',
     label: 'العنابي',
     bgClass: 'bg-light-burgundy text-light-on-burgundy',
     textClass: 'text-light-on-burgundy',
-    bgHex: '#AA2F56',
+    bgHex: '#951341',
     textHex: '#FFFFFF',
-    accentHex: '#FDD589',
+    accentHex: '#F9B8CE',
   },
   {
     id: 'mustard',
     label: 'الخردلي',
     bgClass: 'bg-light-mustard text-light-on-mustard',
     textClass: 'text-light-on-mustard',
-    bgHex: '#775A00',
+    bgHex: '#745714',
     textHex: '#FFFFFF',
-    accentHex: '#FDD589',
+    accentHex: '#EBCE7B',
   },
 ];
 
@@ -100,60 +100,104 @@ function drawTreeEmblem(
   const scale = size / 200;
   ctx.scale(scale, scale);
 
-  ctx.fillStyle = '#002819';
+  // Outer green mosaic border matching reference Column 5
+  ctx.fillStyle = '#549D2C';
   ctx.strokeStyle = accentHex;
-  ctx.lineWidth = 5;
+  ctx.lineWidth = 4;
   ctx.beginPath();
-  ctx.roundRect(8, 8, 184, 184, 20);
+  ctx.roundRect(6, 6, 188, 188, 12);
   ctx.fill();
   ctx.stroke();
 
-  // Trunk
-  ctx.fillStyle = '#77AC90';
+  // Inner forest green tree field
+  ctx.fillStyle = '#2E6714';
+  ctx.strokeStyle = '#B9E87C';
+  ctx.lineWidth = 2;
+  ctx.fillRect(30, 30, 140, 140);
+  ctx.strokeRect(30, 30, 140, 140);
+
+  // Tree silhouette (#B9E87C)
+  ctx.fillStyle = '#B9E87C';
   ctx.beginPath();
-  ctx.moveTo(74, 162);
-  ctx.quadraticCurveTo(92, 160, 96, 128);
-  ctx.lineTo(96, 54);
-  ctx.lineTo(104, 54);
-  ctx.lineTo(104, 128);
-  ctx.quadraticCurveTo(108, 160, 126, 162);
+  ctx.moveTo(68, 160);
+  ctx.bezierCurveTo(82, 158, 92, 146, 94, 124);
+  ctx.lineTo(95, 86);
+  ctx.lineTo(105, 86);
+  ctx.lineTo(106, 124);
+  ctx.bezierCurveTo(108, 146, 118, 158, 132, 160);
   ctx.closePath();
   ctx.fill();
 
-  // Branches
-  ctx.strokeStyle = '#77AC90';
-  ctx.lineWidth = 8;
-  ctx.lineCap = 'round';
-  const branches: [number, number, number, number][] = [
-    [96, 132, 58, 104],
-    [104, 132, 142, 104],
-    [96, 102, 60, 72],
-    [104, 102, 140, 72],
-    [96, 74, 74, 48],
-    [104, 74, 126, 48],
-  ];
-  branches.forEach(([x1, y1, x2, y2]) => {
+  // Sweeping symmetrical curved boughs
+  const drawPath = (pts: (ctx: CanvasRenderingContext2D) => void) => {
     ctx.beginPath();
-    ctx.moveTo(x1, y1);
-    ctx.quadraticCurveTo((x1 + x2) / 2, y1 - 2, x2, y2);
-    ctx.stroke();
+    pts(ctx);
+    ctx.fill();
+  };
+  drawPath((c) => {
+    c.moveTo(95, 112);
+    c.bezierCurveTo(80, 112, 63, 108, 49, 95);
+    c.bezierCurveTo(63, 99, 79, 101, 95, 98);
+    c.closePath();
+  });
+  drawPath((c) => {
+    c.moveTo(105, 112);
+    c.bezierCurveTo(120, 112, 137, 108, 151, 95);
+    c.bezierCurveTo(137, 99, 121, 101, 105, 98);
+    c.closePath();
+  });
+  drawPath((c) => {
+    c.moveTo(96, 95);
+    c.bezierCurveTo(79, 88, 64, 76, 52, 62);
+    c.bezierCurveTo(66, 70, 81, 80, 96, 84);
+    c.closePath();
+  });
+  drawPath((c) => {
+    c.moveTo(104, 95);
+    c.bezierCurveTo(121, 88, 136, 76, 148, 62);
+    c.bezierCurveTo(134, 70, 119, 80, 104, 84);
+    c.closePath();
   });
 
-  // Crown & Leaves
-  ctx.fillStyle = accentHex;
-  const leaves: [number, number][] = [
-    [100, 34],
-    [48, 96],
-    [152, 96],
-    [52, 64],
-    [148, 64],
-    [70, 42],
-    [130, 42],
+  // Crown branches
+  ctx.strokeStyle = '#B9E87C';
+  ctx.lineWidth = 4.5;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(97, 86);
+  ctx.quadraticCurveTo(91, 68, 76, 50);
+  ctx.moveTo(103, 86);
+  ctx.quadraticCurveTo(109, 68, 124, 50);
+  ctx.moveTo(100, 88);
+  ctx.lineTo(100, 52);
+  ctx.stroke();
+
+  // Almond leaves around the canopy
+  const leaves: [number, number, number, number, number][] = [
+    [100, 46, 3.5, 9, 0],
+    [89, 49, 3.5, 8.5, -0.4],
+    [111, 49, 3.5, 8.5, 0.4],
+    [76, 52, 8.5, 3.8, -0.5],
+    [124, 52, 8.5, 3.8, 0.5],
+    [62, 60, 9.5, 4, -0.35],
+    [138, 60, 9.5, 4, 0.35],
+    [52, 72, 9.5, 4, -0.2],
+    [148, 72, 9.5, 4, 0.2],
+    [49, 85, 9.5, 4, 0],
+    [151, 85, 9.5, 4, 0],
+    [53, 97, 9, 3.8, 0.1],
+    [147, 97, 9, 3.8, -0.1],
+    [76, 70, 8, 3.8, -0.45],
+    [124, 70, 8, 3.8, 0.45],
   ];
-  leaves.forEach(([lx, ly]) => {
+  leaves.forEach(([lx, ly, rx, ry, rot]) => {
+    ctx.save();
+    ctx.translate(lx, ly);
+    ctx.rotate(rot);
     ctx.beginPath();
-    ctx.arc(lx, ly, 7, 0, Math.PI * 2);
+    ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2);
     ctx.fill();
+    ctx.restore();
   });
 
   ctx.restore();

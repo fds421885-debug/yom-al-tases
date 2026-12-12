@@ -6,6 +6,7 @@ import {
   type GalleryCategory,
 } from '../data/galleryData';
 import { HeritageArtwork } from '../components/HeritageArtwork';
+import { PillarMotifPattern } from '../components/NajdiPatterns';
 import { SourcePopover } from '../components/SourcePopover';
 
 export default function GalleryPage() {
@@ -52,8 +53,13 @@ export default function GalleryPage() {
   return (
     <div className="flex flex-col flex-1">
       {/* Page Hero Banner */}
-      <section className="bg-light-lime text-light-on-lime py-10 sm:py-12 border-b-2 border-golden-sand">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
+      <section className="relative overflow-hidden bg-light-lime text-light-on-lime py-10 sm:py-12 border-b-2 border-golden-sand">
+        <PillarMotifPattern type="palms" accentHex="#B9E87C" opacityClass="opacity-38" />
+        <div
+          className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
           <div className="flex flex-col gap-1.5">
             <span className="font-label text-xs sm:text-sm font-bold opacity-90">
               أرشيف بصري موثّق
@@ -83,9 +89,9 @@ export default function GalleryPage() {
                   setLightboxIndex(null);
                 }}
                 aria-pressed={active}
-                className={`px-5 py-2 rounded-full font-label text-sm font-bold transition-colors cursor-pointer ${
+                className={`px-5 py-2 rounded-full font-label text-sm font-bold transition-all cursor-pointer ${
                   active
-                    ? 'bg-light-primary text-light-on-primary border border-golden-sand'
+                    ? 'bg-light-lime text-light-on-lime border-2 border-golden-sand shadow-sm'
                     : 'bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high'
                 }`}
               >

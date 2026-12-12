@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useMotionConfig } from '../hooks/useMotionConfig';
 import { AppLink, type AppRoute } from '../router';
+import { PillarMotifPattern, type HeritagePatternType } from './NajdiPatterns';
 
 interface PortalItem {
   to: AppRoute;
@@ -20,6 +21,8 @@ interface PortalItem {
   icon: typeof Clock;
   bgClass: string;
   textClass: string;
+  patternType: HeritagePatternType;
+  accentHex: string;
 }
 
 const PORTAL_ITEMS: PortalItem[] = [
@@ -31,15 +34,19 @@ const PORTAL_ITEMS: PortalItem[] = [
     icon: Clock,
     bgClass: 'bg-light-primary-container',
     textClass: 'text-light-on-primary',
+    patternType: 'royal-emerald',
+    accentHex: '#C8A45D',
   },
   {
     to: '/heritage',
     title: 'خريطة تراث مناطق المملكة',
-    subtitle: 'استكشف الأزياء التقليدية والمأكولات والحرف والعمارة عبر خمس مناطق سعودية.',
+    subtitle: 'استكشف الأزياء التقليدية والمأكولات والحرف والعمارة والفنون عبر خمسة أقاليم ثقافية سعودية.',
     cta: 'استكشف المناطق',
     icon: Map,
     bgClass: 'bg-light-turquoise',
     textClass: 'text-light-on-turquoise',
+    patternType: 'diamonds',
+    accentHex: '#7CE8E1',
   },
   {
     to: '/experience',
@@ -49,6 +56,8 @@ const PORTAL_ITEMS: PortalItem[] = [
     icon: Landmark,
     bgClass: 'bg-light-terracotta',
     textClass: 'text-light-on-terracotta',
+    patternType: 'arches',
+    accentHex: '#F6A593',
   },
   {
     to: '/quiz',
@@ -58,6 +67,8 @@ const PORTAL_ITEMS: PortalItem[] = [
     icon: Award,
     bgClass: 'bg-light-lavender',
     textClass: 'text-light-on-lavender',
+    patternType: 'chevrons',
+    accentHex: '#DCD5FA',
   },
   {
     to: '/studio',
@@ -67,6 +78,8 @@ const PORTAL_ITEMS: PortalItem[] = [
     icon: Palette,
     bgClass: 'bg-light-mustard',
     textClass: 'text-light-on-mustard',
+    patternType: 'sunburst',
+    accentHex: '#EBCE7B',
   },
   {
     to: '/challenge',
@@ -76,15 +89,19 @@ const PORTAL_ITEMS: PortalItem[] = [
     icon: Trophy,
     bgClass: 'bg-light-burgundy',
     textClass: 'text-light-on-burgundy',
+    patternType: 'peaks',
+    accentHex: '#F48FB1',
   },
   {
     to: '/gallery',
     title: 'مكتبة التراث السعودي',
-    subtitle: 'أرشيف بصري مصنّف للعمارة والأزياء والسدو والقط العسيري مع مصادر موثّقة.',
+    subtitle: 'أرشيف بصري مصنّف للعمارة والأزياء والسدو والضيافة مع مصادر موثّقة.',
     cta: 'تصفح المكتبة',
     icon: Images,
     bgClass: 'bg-light-lime',
     textClass: 'text-light-on-lime',
+    patternType: 'palms',
+    accentHex: '#B9E87C',
   },
 ];
 
@@ -132,9 +149,19 @@ export function PortalCardsSection() {
               >
                 <AppLink
                   to={item.to}
-                  className={`group h-full flex flex-col justify-between gap-5 p-6 sm:p-7 rounded-2xl border border-golden-sand/60 shadow-sm hover:shadow-xl transition-all duration-200 hover:-translate-y-1 ${item.bgClass} ${item.textClass}`}
+                  className={`group relative overflow-hidden h-full flex flex-col justify-between gap-5 p-6 sm:p-7 rounded-2xl border border-golden-sand/60 shadow-sm hover:shadow-xl transition-all duration-200 hover:-translate-y-1 ${item.bgClass} ${item.textClass}`}
                 >
-                  <div className="flex items-start justify-between gap-4">
+                  <PillarMotifPattern
+                    type={item.patternType}
+                    accentHex={item.accentHex}
+                    opacityClass="opacity-38"
+                  />
+                  <div
+                    className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/30 via-black/10 to-transparent"
+                    aria-hidden="true"
+                  />
+
+                  <div className="relative z-10 flex items-start justify-between gap-4">
                     <div className="flex flex-col gap-2">
                       <h3 className="font-headline text-xl font-bold leading-snug">
                         {item.title}
@@ -148,7 +175,7 @@ export function PortalCardsSection() {
                     </span>
                   </div>
 
-                  <div className="pt-3 border-t border-white/20 flex items-center justify-between text-xs sm:text-sm font-label font-bold">
+                  <div className="relative z-10 pt-3 border-t border-white/20 flex items-center justify-between text-xs sm:text-sm font-label font-bold">
                     <span>{item.cta}</span>
                     <ArrowLeft className="w-4 h-4 transition-transform duration-150 group-hover:-translate-x-1" />
                   </div>

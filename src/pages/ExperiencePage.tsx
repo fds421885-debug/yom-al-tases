@@ -16,8 +16,18 @@ import {
   type PastLifeSpotId,
 } from '../data/pastLifeData';
 import { PastLifeVillageScene } from '../components/HeritageArtwork';
+import { PillarMotifPattern, type HeritagePatternType } from '../components/NajdiPatterns';
 import { SourcePopover } from '../components/SourcePopover';
 import { useMotionConfig } from '../hooks/useMotionConfig';
+
+const SPOT_PATTERN: Record<PastLifeSpotId, { pattern: HeritagePatternType; accent: string }> = {
+  souq: { pattern: 'diamonds', accent: '#7CE8E1' },
+  majlis: { pattern: 'peaks', accent: '#F48FB1' },
+  house: { pattern: 'sunburst', accent: '#EBCE7B' },
+  crafts: { pattern: 'chevrons', accent: '#DCD5FA' },
+  tools: { pattern: 'palms', accent: '#B9E87C' },
+  hospitality: { pattern: 'royal-emerald', accent: '#C8A45D' },
+};
 
 function SpotIcon({ id, className = 'w-4 h-4' }: { id: PastLifeSpotId; className?: string }) {
   switch (id) {
@@ -78,8 +88,13 @@ export default function ExperiencePage() {
   return (
     <div className="flex flex-col flex-1">
       {/* Page Hero Banner */}
-      <section className="bg-light-terracotta text-light-on-terracotta py-10 sm:py-12 border-b-2 border-golden-sand">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
+      <section className="relative overflow-hidden bg-light-terracotta text-light-on-terracotta py-10 sm:py-12 border-b-2 border-golden-sand">
+        <PillarMotifPattern type="arches" accentHex="#F6A593" opacityClass="opacity-35" />
+        <div
+          className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
           <div className="flex flex-col gap-1.5">
             <span className="font-label text-xs sm:text-sm font-bold opacity-90">
               مشهد تفاعلي ثنائي الأبعاد
@@ -152,19 +167,27 @@ export default function ExperiencePage() {
             {PAST_LIFE_ORDER.map((id) => {
               const s = PAST_LIFE_SPOTS[id];
               const isSelected = id === activeSpotId;
+              const spotTheme = SPOT_PATTERN[id];
               return (
                 <button
                   key={id}
                   type="button"
                   onClick={() => handleSelectSpot(id)}
-                  className={`p-2.5 rounded-xl font-label text-xs font-bold flex flex-col items-center gap-1 text-center transition-colors cursor-pointer ${
+                  className={`relative overflow-hidden p-2.5 rounded-xl font-label text-xs font-bold flex flex-col items-center gap-1 text-center transition-all cursor-pointer ${
                     isSelected
-                      ? 'bg-light-primary text-golden-sand border-2 border-golden-sand'
+                      ? `${s.badgeClass} border-2 border-golden-sand shadow-md`
                       : 'bg-light-surface-container text-light-primary border border-light-outline-variant hover:bg-light-surface-container-high'
                   }`}
                 >
-                  <SpotIcon id={id} className="w-4 h-4" />
-                  <span className="leading-tight">{s.shortLabel}</span>
+                  {isSelected && (
+                    <PillarMotifPattern
+                      type={spotTheme.pattern}
+                      accentHex={spotTheme.accent}
+                      opacityClass="opacity-30"
+                    />
+                  )}
+                  <SpotIcon id={id} className="relative z-10 w-4 h-4" />
+                  <span className="relative z-10 leading-tight">{s.shortLabel}</span>
                 </button>
               );
             })}

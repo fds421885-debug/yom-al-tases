@@ -12,6 +12,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { QUIZ_QUESTIONS } from '../data/heritageData';
+import { PillarMotifPattern } from '../components/NajdiPatterns';
 import { SourcePopover } from '../components/SourcePopover';
 import { TreeOfLifeSvg } from '../components/TreeOfLifeSvg';
 import { useMotionConfig } from '../hooks/useMotionConfig';
@@ -107,8 +108,13 @@ export default function QuizPage() {
   return (
     <div className="flex flex-col flex-1">
       {/* Page Hero Banner */}
-      <section className="bg-light-lavender text-light-on-lavender py-10 sm:py-12 border-b-2 border-golden-sand">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
+      <section className="relative overflow-hidden bg-light-lavender text-light-on-lavender py-10 sm:py-12 border-b-2 border-golden-sand">
+        <PillarMotifPattern type="chevrons" accentHex="#DCD5FA" opacityClass="opacity-35" />
+        <div
+          className="absolute inset-0 pointer-events-none bg-gradient-to-l from-black/28 via-black/10 to-transparent"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4 md:gap-8">
           <div className="flex flex-col gap-1.5">
             <span className="font-label text-xs sm:text-sm font-bold opacity-90">
               مسابقة ثقافية تفاعلية
