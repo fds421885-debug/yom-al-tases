@@ -1,6 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import { IntroSequence } from './components/IntroSequence';
+import { FoundingCountdownBanner } from './components/FoundingCountdownBanner';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { normalizeRoute, useRouter, type AppRoute } from './router';
@@ -98,6 +99,8 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen overflow-x-clip flex flex-col bg-light-surface text-light-on-surface">
         <IntroSequence visible={showIntro} onComplete={handleIntroComplete} />
+
+        <FoundingCountdownBanner />
 
         <Navbar />
 
